@@ -52,7 +52,7 @@ function check(rule,c){
  const delta=gap(c),[a,b]=c.p.map(x=>Math.round(x*100)),fall=(a-b)*100/a
  const tests={
  event:[delta==null?null:delta==='after'||delta>0,delta==null?'公告先后未知':(delta==='after'||delta>0?'公告晚于加仓':'公告早于加仓')],
- price:[(a-b)*100>=a*rule.price,'相对建仓价'+(fall>=0?'下跌':'上涨')+Math.abs(fall).toFixed(2)+'%（跌幅门槛 '+rule.price+'%）'],
+ price:!(a>0&&b>0)?[null,'缺少建仓或加仓成交价']:[(a-b)*100>=a*rule.price,'相对建仓价'+(fall>=0?'下跌':'上涨')+Math.abs(fall).toFixed(2)+'%（跌幅门槛 '+rule.price+'%）'],
  heat:[c.heat==null?null:c.heat>=rule.heat,c.heat==null?'无热度数据':'热度 '+c.heat+' / 门槛 '+rule.heat],
  date:[c.day>=rule.date,'加仓日 '+c.day+' / 起始日 '+rule.date]}
  const rows=Object.keys(rule.items).filter(k=>rule.items[k]).map(k=>tests[k])

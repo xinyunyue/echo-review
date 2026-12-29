@@ -1,0 +1,14 @@
+.version{color:#315cf5;font:600 11px/1.2 Arial;background:#edf3ff;letter-spacing:0;border-radius:5px;padding:4px 6px}
+.ticker{font:15px Consolas,monospace;color:#637493}.daily{touch-action:pan-y;cursor:crosshair;font-family:Consolas,sans-serif}
+#bar-info{display:flex;gap:5px 12px;align-items:center;color:#4c6082;flex-wrap:wrap;font-size:12px;min-height:32px;padding:0 6px;margin-bottom:7px}#bar-info b{color:#20304b}
+#day-slider{padding:0;margin:0 2% 8px;width:96%;height:4px;accent-color:#315cf5;cursor:pointer}
+#bench{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:16px 0 9px;border-radius:9px;background:#f5f8fd;padding:13px 10px}
+#bench>div{display:flex;flex-direction:column;padding:0 8px}#bench>div+div{border-left:1px solid #dee4ee;padding-left:16px}
+#bench b{font:600 19px/1.6 Arial}#bench small{font-size:12px}
+.coach{background:linear-gradient(155deg,#e7eeff,#fff 32%)}.coach .quote{background:#f0f4fc}.coach>.card{margin-top:16px;padding:14px}
+#recall{padding:12px;line-height:1.8;min-height:105px;display:block}
+#recall:focus{outline:2px solid #90aafa}.reply{overflow-wrap:anywhere}
+.reply h3{font-size:16px;margin-top:10px;color:#1e408d}.reply>p{padding:9px 0}
+.lesson{margin:12px 0 15px;padding:13px;border-radius:9px;background:#eff8f6;font-size:13px}.lesson b{color:#056e5c}.lesson p{margin:5px 0 7px}#response{line-height:1.75}.evidence time{white-space:nowrap}
+@media(max-width:1090px){#bench small{font-size:11px}#bench>div+div{padding-left:6px}#bench{padding:10px 6px}.top select{font-size:18px}}
+@media(max-width:600px){.top>div:first-child{gap:7px}.top .tag{font-size:11px}.top select{padding:0}.ticker{font-size:13px}#bench b{font-size:16px}#bench>div{padding:0 3px}#bar-info{font-size:11px}.brand span{font-size:18px}.bar .actions{gap:10px}.market .tag{font-size:10px}.grid.replay>.stack{display:contents}.market .row{gap:6px}.market .price{font-size:24px}.coach>.card{padding:10px}.coach .tag{font-size:11px}}

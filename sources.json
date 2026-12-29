@@ -1,0 +1,184 @@
+{
+  "quotes": [
+    {
+      "symbol": "sh000300",
+      "name": "沪深300",
+      "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh000300,day,2024-08-01,2024-11-08,100,"
+    },
+    {
+      "symbol": "sh600519",
+      "name": "贵州茅台",
+      "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600519,day,2024-08-01,2024-11-08,100,"
+    },
+    {
+      "symbol": "sz300059",
+      "name": "东方财富",
+      "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz300059,day,2024-08-01,2024-11-08,100,"
+    },
+    {
+      "symbol": "sz300750",
+      "name": "宁德时代",
+      "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz300750,day,2024-08-01,2024-11-08,100,"
+    },
+    {
+      "symbol": "sz399975",
+      "name": "证券公司",
+      "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz399975,day,2024-08-01,2024-11-08,100,"
+    },
+    {
+      "symbol": "sz399976",
+      "name": "CS新能车",
+      "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz399976,day,2024-08-01,2024-11-08,100,"
+    },
+    {
+      "symbol": "sz399997",
+      "name": "中证白酒",
+      "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz399997,day,2024-08-01,2024-11-08,100,"
+    }
+  ],
+  "verify": [
+    {
+      "file": "verify-300059.json",
+      "url": "https://q.stock.sohu.com/hisHq?code=cn_300059&start=20240920&end=20241108&stat=0&order=D&period=d&rt=json"
+    },
+    {
+      "file": "verify-300750.json",
+      "url": "https://q.stock.sohu.com/hisHq?code=cn_300750&start=20240924&end=20241108&stat=0&order=A&period=d&rt=json"
+    },
+    {
+      "file": "verify-600519.json",
+      "url": "https://q.stock.sohu.com/hisHq?code=cn_600519&start=20240924&end=20241108&stat=0&order=A&period=d&rt=json"
+    }
+  ],
+  "cases": [
+    {
+      "name": "比亚迪",
+      "code": "002594",
+      "day": "2025-08-22",
+      "question": "加仓前，有什么新信息，还是怕错过上涨？",
+      "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz002594,day,2025-07-01,2025-09-30,100,",
+      "secondary": "https://q.stock.sohu.com/hisHq?code=cn_002594&start=20250701&end=20250930&stat=0&order=A&period=d&rt=json",
+      "plan": [
+        [
+          "08-06",
+          "买入",
+          200,
+          "想试试自己的判断，先买入计划中的一部分。"
+        ],
+        [
+          "08-22",
+          "加仓",
+          100,
+          "看到尾盘走强，我怕错过下一段上涨，提前加了仓。",
+          "我看到盘中价格走高，手边没有新的经营数据。",
+          "原计划等到下一次经营数据出来，再判断需求有没有增加。",
+          "8 月 29 日收盘更高，但 9 月 4 日又跌到这次加仓价以下。我始终没核对需求数据。"
+        ],
+        [
+          "08-29",
+          "减仓",
+          100,
+          "账面有了浮盈，我卖出三分之一，想先锁定一部分结果。"
+        ],
+        [
+          "09-04",
+          "减仓",
+          100,
+          "看到价格回落，我临时又减了一半。"
+        ],
+        [
+          "09-17",
+          "清仓",
+          100,
+          "到了自己设定的复盘日，我结束了这轮交易。"
+        ]
+      ]
+    },
+    {
+      "name": "招商银行",
+      "code": "600036",
+      "day": "2025-09-01",
+      "question": "第二次加仓，是看到了新证据，还是想早点回本？",
+      "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600036,day,2025-08-01,2025-09-30,100,",
+      "secondary": "https://q.stock.sohu.com/hisHq?code=cn_600036&start=20250801&end=20250930&stat=0&order=A&period=d&rt=json",
+      "plan": [
+        [
+          "08-05",
+          "买入",
+          500,
+          "我打算用两个月观察自己的判断。"
+        ],
+        [
+          "08-22",
+          "加仓",
+          300,
+          "价格比首次买入时低，我分批补了一次。"
+        ],
+        [
+          "09-01",
+          "加仓",
+          200,
+          "我想着再摊低一点成本，就能早点回本。",
+          "我当时只对照了账户成本和股价，没查公司经营情况。",
+          "我觉得价格会回到第一次买入时的水平，没有写下期限。",
+          "9 月 11 日我卖出 400 股，月底前卖完余下的 600 股，两笔都亏损了。"
+        ],
+        [
+          "09-11",
+          "减仓",
+          400,
+          "我想降低单只股票占用的资金，卖出四成持股。"
+        ],
+        [
+          "09-25",
+          "清仓",
+          600,
+          "我停止等待回本，决定结束这一轮。"
+        ]
+      ]
+    },
+    {
+      "name": "美的集团",
+      "code": "000333",
+      "day": "2025-09-26",
+      "question": "上一轮赚了钱，会影响这次加仓的理由吗？",
+      "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz000333,day,2025-07-01,2025-09-30,100,",
+      "secondary": "https://q.stock.sohu.com/hisHq?code=cn_000333&start=20250701&end=20250930&stat=0&order=A&period=d&rt=json",
+      "plan": [
+        [
+          "08-08",
+          "买入",
+          300,
+          "我先记录一次分批退出的练习。"
+        ],
+        [
+          "08-26",
+          "减仓",
+          100,
+          "有了浮盈，我先兑现一部分。"
+        ],
+        [
+          "09-08",
+          "清仓",
+          200,
+          "卖出剩余股份，结束第一轮。"
+        ],
+        [
+          "09-12",
+          "买入",
+          200,
+          "上一轮盈利后，我把回落当成了再来一次的机会。"
+        ],
+        [
+          "09-26",
+          "加仓",
+          100,
+          "朋友说这次和上次很像，我想重复第一轮的结果。",
+          "我看到的是朋友发来的两段走势图，没有对照公司的经营变化。",
+          "我认为形态相似，后面的走势也会相似。",
+          "到 9 月 30 日仍持有 300 股，还没有卖出。上一轮的利润已经落袋，这一轮结果还未确定。"
+        ]
+      ]
+    }
+  ]
+}

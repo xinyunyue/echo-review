@@ -1,0 +1,48 @@
+#toast{z-index:10000}
+dialog:has(.drop){width:min(690px,96vw)}
+.landing{grid-template-columns:minmax(0,1.55fr) minmax(340px,1fr);align-items:stretch}
+.landing .card,.journal .card{overflow-wrap:anywhere}
+.drop{background:#f7f9ff;border:1.5px dashed #a4b8ec;border-radius:12px;text-align:center;padding:47px 12px 40px}
+.drop.drag{background:#e5ecff}
+.drop svg{color:var(--blue);display:block;margin:0 auto 16px}
+.drop h2{font-size:20px}
+.drop p{margin:6px 0 23px}
+.drop button{min-width:112px;margin:0 5px}
+.drop small{display:block;margin-top:17px}
+.example{display:flex;flex-direction:column;justify-content:space-between}
+#mini{margin:14px 0;min-height:90px}
+#mini svg,#candles svg{display:block;width:100%;font:12px Arial;fill:#63738e;user-select:none}
+.hist{border-top:1px solid var(--line);padding:14px 0 0;margin-top:14px}
+.jopen{text-align:left;max-width:100%}
+.jopen p{font-size:12px;margin-top:4px}
+.thumb{display:block;max-width:100%;max-height:34vh;margin:0 auto 16px}
+#candles svg,#photo{cursor:crosshair}
+#photo{position:relative;margin:12px auto;user-select:none}
+#photo img{display:block;width:100%;pointer-events:none}
+#photo span{position:absolute;color:white;transform:translate(-50%,-50%);width:24px;line-height:24px;background:var(--blue);text-align:center;border-radius:50%;box-shadow:0 0 0 2px white,0 0 0 3px var(--blue)}
+#photo span.active{background:#df8500;font-size:19px}
+#jQuote{margin-bottom:9px;color:#334460}
+#pan{padding:2px 0;width:80%;accent-color:var(--blue)}
+.scroll{overflow:auto;max-height:310px}
+.jledger table{text-align:left;width:100%;white-space:nowrap;border-spacing:0;font-size:13px}
+.jledger td,.jledger th{padding:10px 8px;border-bottom:1px solid var(--line)}
+.jledger th{background:#f5f7fb;color:#65728a;font-weight:500;position:sticky;top:0}
+.jledger tbody tr{cursor:pointer}
+.jledger tr:hover,.jledger tr.focus{background:#eff4ff}
+.duo,.trio{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.trio{grid-template-columns:repeat(3,minmax(0,1fr))}
+.junit{display:grid;grid-template-columns:minmax(0,1fr) 57px;gap:4px}
+.junit select{padding:8px}
+#jForm input,#jForm select{padding:7px 8px}
+#jForm textarea{display:block;min-height:60px;margin-top:4px;font-size:13px;padding:7px 9px}
+#jForm details{padding:13px 0;border-block:1px solid var(--line)}
+#jForm{gap:14px}
+.jsections{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:20px}
+.jsections article{border-top:1px solid var(--line);padding-top:16px}
+.jsections i{color:var(--blue);font:600 13px Arial;margin-right:8px}
+.jsections p{margin-top:8px;white-space:pre-wrap;font-size:13px}
+.jsections .sub{font-size:12px}
+.jask{background:#edf2ff;border-radius:9px;padding:11px;margin-top:10px;font-size:13px;color:#264aa8}
+#report{scroll-margin:16px}
+@media(max-width:900px){.landing,.journal{grid-template-columns:minmax(0,1fr)}.journal>.stack{display:contents}.journal #jp{order:1}.jledger{order:2}.journal #jForm{order:3}.journal #report{order:4}.drop{padding:30px 4px}.drop button{min-width:96px}.drop p{font-size:12px}.landing .tiny{justify-content:center}}
+@media(max-width:600px){.jsections{grid-template-columns:1fr}#jForm{padding:14px}.jledger td,.jledger th{padding:8px 5px}#candles svg{min-width:0}#jForm .primary,#jForm .outline{padding:8px 10px}}

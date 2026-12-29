@@ -1,0 +1,16 @@
+data/
+.samples-*/
+Echo-samples.html
+.env
+.env.*
+*.gguf
+*.log
+node_modules/
+.vercel/
+echo-runtime/
+*.xlsx
+*.xls
+*.csv
+!操作模板.csv
+!日线模板.csv
+!模拟交割单-600519.csv

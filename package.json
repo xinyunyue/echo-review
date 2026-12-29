@@ -1,1 +1,24 @@
-{"name":"echo-review","version":"0.1.0","private":true,"scripts":{"start":"node server.js","test":"node --test core.test.js"},"engines":{"node":">=22"}}
+{
+  "name": "echo-review",
+  "version": "3.6.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node run-tests.js",
+    "verify:rules": "node simulate.js",
+    "offline": "node offline.js",
+    "launch": "node launch.js",
+    "samples": "node prepare-samples.js && node offline.js",
+    "test:basic": "node --test journal.test.js analyst.test.js",
+    "test:full": "node --test core.test.js studio.test.js journal.test.js friend.test.js analyst.test.js decision.test.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xinyunyue/echo-review.git"
+  }
+}
+

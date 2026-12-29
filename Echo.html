@@ -1,290 +1,1553 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>回响 Echo · 投资决策复盘</title><style>*{box-sizing:border-box} :root{--blue:#305bf0;--ink:#15223c;--text:#46546e;--muted:#6b7890;--line:#e3e8f0;--bg:#f4f6fa;--up:#d74447;--down:#098775}
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>小k笔记 · 和小k一起复盘</title><style>*{box-sizing:border-box} :root{--blue:#305bf0;--ink:#15223c;--text:#46546e;--muted:#6b7890;--line:#e3e8f0;--bg:#f4f6fa;--up:#d74447;--down:#098775}
 body{margin:0;color:var(--ink);background:var(--bg);font:14px/1.65 "Microsoft YaHei UI","PingFang SC",system-ui,sans-serif;font-variant-numeric:tabular-nums}button,input,select,textarea{font:inherit;color:inherit}button,a,select,summary{cursor:pointer}button{border:0;background:transparent;padding:0}button:hover,a:hover{color:var(--blue);filter:brightness(.95)}button:disabled{opacity:.5;cursor:default}a,.link{color:var(--blue);text-decoration:none}input,select,textarea{border:1px solid #d7deeb;border-radius:8px;background:white;padding:9px 11px;width:100%;min-width:0}input[type=checkbox],input[type=radio]{width:auto;accent-color:var(--blue)}textarea{resize:vertical;min-height:84px}label{display:block;color:var(--text);font-size:13px}label input,label select{margin-top:5px}h1,h2,h3,p{margin:0}h1{font-size:24px;letter-spacing:-.6px}h2{font-size:17px}h3{font-size:15px}small,.sub,footer{font-size:12px;color:var(--muted)}p{color:var(--text)}.bar,main,footer{max-width:1352px;padding:0 40px;margin:auto}header{background:white;border-bottom:1px solid var(--line)}.bar,.row,.brand,nav,.actions,.wrap,.steps,.pick,.flex,.tabs,.legend{display:flex;align-items:center;gap:12px}.bar{height:70px}.brand{font-weight:800;font-size:21px;gap:8px}.brand span{font:700 20px Arial;letter-spacing:-1px}.actions{margin-left:auto;gap:22px}#about{border:1.6px solid var(--muted);border-radius:50%;color:var(--muted);width:20px;height:20px;font:bold 14px Arial}nav{margin-left:56px;gap:38px;height:100%}nav button{height:100%;position:relative;font-weight:600;color:var(--text);font-size:15px}nav button.on{color:var(--blue)}nav .on:after{content:"";position:absolute;bottom:0;left:0;right:0;height:3px;background:var(--blue);border-radius:4px}
 .primary,.outline,.light{padding:9px 16px;border-radius:8px;font-weight:600;display:inline-flex;align-items:center;justify-content:center;gap:7px}.primary,.primary:hover{background:var(--blue);color:white;box-shadow:0 2px 4px #15339614}.outline{border:1px solid #d8dfeb;background:white}.light{color:var(--blue);background:#ebf0ff}.full{width:100%;padding:13px}.between{justify-content:space-between}.wrap{flex-wrap:wrap}.top{margin:26px 0 20px}.top select{font-size:21px;font-weight:700;border:none;background:none;width:auto;max-width:260px;padding:0 8px 0 0}.tag{display:inline-block;color:#526079;background:#e9edf4;font-size:12px;border-radius:5px;line-height:1.5;padding:3px 8px;font-weight:500}.blue{color:var(--blue);background:#ebf0ff}.green{color:#087761;background:#def6ef}.warm{color:#aa5a14;background:#fff1dc}.steps{gap:5px;padding:4px;background:#e8ecf4;border-radius:10px}.steps button{padding:6px 16px;border-radius:7px;color:#5c6983;font-size:13px}.steps .on{background:white;box-shadow:0 1px 5px #23345918;color:var(--blue);font-weight:600}.steps b{font:600 12px Arial;margin-right:6px}.grid{display:grid;grid-template-columns:minmax(0,1.83fr) minmax(345px,1fr);gap:20px;align-items:start}.stack{display:grid;gap:18px;min-width:0}.card{background:white;border:1px solid var(--line);border-radius:15px;padding:22px 24px;box-shadow:0 3px 7px #17295203;min-width:0}.quote{padding:13px 16px;background:#f6f8fc;border-radius:9px;color:#293a59;margin:9px 0 16px;overflow-wrap:anywhere}.coach{background:linear-gradient(160deg,#e8efff 0%,#fff 34%);border-color:#d5e0fb}.star{color:var(--blue);font-size:24px;line-height:1}.coach h2{font-size:18px}.coach h1{font-size:20px;line-height:1.5;margin:19px 0 9px}.hr{height:1px;background:var(--line);margin:19px 0}.pick{border:1px solid #dde3ec;border-radius:9px;padding:12px 13px;margin:10px 0;font-size:14px;color:#273653;cursor:pointer;line-height:1.55}.pick:has(:checked){background:#f1f5ff;border-color:#819efb;color:#1d4ee0}.pick input{margin:0}.mt{margin-top:16px}.mb{margin-bottom:14px}.tiny{font-size:12px}.center{text-align:center}.tabs{gap:18px}.tabs button{color:#6a758a;font-size:13px}.tabs .on{font-weight:600;color:var(--blue)}.chart{position:relative;margin:10px -6px 0}.chart svg{width:100%;display:block;touch-action:pan-y}.chart output{position:absolute;left:9px;top:4px;background:#172442ed;color:white;padding:4px 9px;border-radius:5px;pointer-events:none;font:12px/1.6 monospace}.legend{font-size:12px;color:#65728a;gap:15px}.legend span:before{content:"";display:inline-block;width:7px;height:7px;background:var(--blue);border-radius:50%;margin-right:5px}.legend span:last-child:before{background:#e4a540}.events{display:grid;grid-template-columns:104px 64px 1fr;gap:13px;align-items:start;padding:14px 0;border-bottom:1px solid #eff1f5;font-size:13px}.events:last-child{padding-bottom:0;border:none}.events time{font:13px/1.85 Consolas,monospace;color:#64728a}.events a{display:block}.events p{overflow-wrap:anywhere}.up{color:var(--up)}.down{color:var(--down)}.price{font:bold 26px/1.5 Arial;letter-spacing:-.6px}.number{font:700 20px/1.7 Arial}.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;background:#f6f8fc;padding:14px;border-radius:10px;margin-top:15px}details{margin-top:12px;color:var(--text);font-size:13px}summary{color:var(--blue)}details p{margin:8px 0}.note{font-size:13px;line-height:1.8;padding:13px;background:#f4f7fd;border-radius:9px;color:#52617e}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.cond{display:flex;align-items:center;gap:10px;border-bottom:1px solid #eef1f6;padding:10px 0;min-height:52px}.cond label{flex:1;font-size:14px}.cond>input{width:140px}.cond input:disabled{background:#f6f7fa}.log{padding:13px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.log p{margin-top:6px;font-size:13px}.log strong{font-size:14px}.log:last-child{border:none}.empty{padding:50px 16px;text-align:center}.empty p{margin:9px auto 16px}.gap{display:grid;gap:12px}dialog{width:min(620px,94vw);border:none;border-radius:16px;padding:26px;color:var(--ink);max-height:92vh}dialog::backdrop{background:#14244166}dialog .close{font-size:24px;line-height:1}#toast{position:fixed;bottom:30px;left:50%;transform:translateX(-50%);background:#172748;color:white;border-radius:9px;padding:11px 20px;z-index:10}#toast:empty{display:none}.error{color:#b94233;font-size:13px}footer{padding-top:28px;padding-bottom:28px;text-align:center}footer button{margin-left:12px;color:var(--blue)}.hide{display:none}
 @media(max-width:1000px){main,.bar,footer{padding-left:18px;padding-right:18px}.grid{grid-template-columns:minmax(0,1.4fr) minmax(305px,1fr);gap:14px}.card{padding:18px}nav{margin-left:24px;gap:20px}.events{grid-template-columns:95px 56px 1fr;gap:6px}}
 @media(max-width:790px){.bar{flex-wrap:wrap;height:auto;padding-top:13px;gap:6px}.actions{gap:14px}.actions .primary{padding:7px 11px}nav{order:3;width:100%;margin:0;height:47px;justify-content:space-around}.grid{grid-template-columns:100%}.top{margin:17px 0}.steps{width:100%}.steps button{flex:1;padding:7px 1px}.stack{gap:14px}.coach{order:1}.evidence{order:2}.grid.replay>.stack{display:contents}.card{padding:16px}.chart{margin:9px -8px 0}.legend{font-size:11px}.events{grid-template-columns:94px 1fr}.events p{grid-column:1/-1}.events span{justify-self:start}.top select{font-size:19px}.brand{font-size:19px}.fields{gap:8px}.price{font-size:22px}.cond>input{width:116px}.card h2{font-size:16px}.tabs{gap:10px}.fields input{padding:8px 5px}#toast{width:90%;text-align:center}.actions{gap:10px}.top .sub{width:100%}.number{font-size:17px}}
+</style><style>#toast{z-index:10000}
+dialog:has(.drop){width:min(690px,96vw)}
+.landing{grid-template-columns:minmax(0,1.55fr) minmax(340px,1fr);align-items:stretch}
+.landing .card,.journal .card{overflow-wrap:anywhere}
+.drop{background:#f7f9ff;border:1.5px dashed #a4b8ec;border-radius:12px;text-align:center;padding:47px 12px 40px}
+.drop.drag{background:#e5ecff}
+.drop svg{color:var(--blue);display:block;margin:0 auto 16px}
+.drop h2{font-size:20px}
+.drop p{margin:6px 0 23px}
+.drop button{min-width:112px;margin:0 5px}
+.drop small{display:block;margin-top:17px}
+.example{display:flex;flex-direction:column;justify-content:space-between}
+#mini{margin:14px 0;min-height:90px}
+#mini svg,#candles svg{display:block;width:100%;font:12px Arial;fill:#63738e;user-select:none}
+.hist{border-top:1px solid var(--line);padding:14px 0 0;margin-top:14px}
+.jopen{text-align:left;max-width:100%}
+.jopen p{font-size:12px;margin-top:4px}
+.thumb{display:block;max-width:100%;max-height:34vh;margin:0 auto 16px}
+#candles svg,#photo{cursor:crosshair}
+#photo{position:relative;margin:12px auto;user-select:none}
+#photo img{display:block;width:100%;pointer-events:none}
+#photo span{position:absolute;color:white;transform:translate(-50%,-50%);width:24px;line-height:24px;background:var(--blue);text-align:center;border-radius:50%;box-shadow:0 0 0 2px white,0 0 0 3px var(--blue)}
+#photo span.active{background:#df8500;font-size:19px}
+#jQuote{margin-bottom:9px;color:#334460}
+#pan{padding:2px 0;width:80%;accent-color:var(--blue)}
+.scroll{overflow:auto;max-height:310px}
+.jledger table{text-align:left;width:100%;white-space:nowrap;border-spacing:0;font-size:13px}
+.jledger td,.jledger th{padding:10px 8px;border-bottom:1px solid var(--line)}
+.jledger th{background:#f5f7fb;color:#65728a;font-weight:500;position:sticky;top:0}
+.jledger tbody tr{cursor:pointer}
+.jledger tr:hover,.jledger tr.focus{background:#eff4ff}
+.duo,.trio{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.trio{grid-template-columns:repeat(3,minmax(0,1fr))}
+.junit{display:grid;grid-template-columns:minmax(0,1fr) 57px;gap:4px}
+.junit select{padding:8px}
+#jForm input,#jForm select{padding:7px 8px}
+#jForm textarea{display:block;min-height:60px;margin-top:4px;font-size:13px;padding:7px 9px}
+#jForm details{padding:13px 0;border-block:1px solid var(--line)}
+#jForm{gap:14px}
+.jsections{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:20px}
+.jsections article{border-top:1px solid var(--line);padding-top:16px}
+.jsections i{color:var(--blue);font:600 13px Arial;margin-right:8px}
+.jsections p{margin-top:8px;white-space:pre-wrap;font-size:13px}
+.jsections .sub{font-size:12px}
+.jask{background:#edf2ff;border-radius:9px;padding:11px;margin-top:10px;font-size:13px;color:#264aa8}
+#report{scroll-margin:16px}
+@media(max-width:900px){.landing,.journal{grid-template-columns:minmax(0,1fr)}.journal>.stack{display:contents}.journal #jp{order:1}.jledger{order:2}.journal #jForm{order:3}.journal #report{order:4}.drop{padding:30px 4px}.drop button{min-width:96px}.drop p{font-size:12px}.landing .tiny{justify-content:center}}
+@media(max-width:600px){.jsections{grid-template-columns:1fr}#jForm{padding:14px}.jledger td,.jledger th{padding:8px 5px}#candles svg{min-width:0}#jForm .primary,#jForm .outline{padding:8px 10px}}
+</style><style>:root{--blue:#116b61;--ink:#1d3637;--text:#445d5b;--muted:#687c79;--line:#e1e8e3;--bg:#f6f8f5}
+[hidden]{display:none!important}
+body{background:linear-gradient(180deg,#fafbf8,var(--bg) 500px);min-height:100vh}
+:focus-visible{outline:3px solid #f9b973;outline-offset:3px}
+.bar,main,footer{max-width:1280px}
+.bar{height:74px}
+.brand{gap:6px}
+.brand span{color:#216259}
+#logo{display:flex;margin-right:2px}
+nav{gap:34px}
+.primary,.light,.outline{border-radius:11px;padding:10px 18px}
+.primary{box-shadow:0 3px 5px #1b615113}
+.light,.blue{background:#e6f5ef;color:#126554}
+.tag{border-radius:7px}
+.card{border-radius:19px;box-shadow:0 5px 16px #233e301f;background:white;box-shadow:0 3px 14px #183d2910}
+input,select,textarea{border-color:#d9e3df}
+button:active{transform:translateY(1px)}
+.welcome{display:flex;align-items:center;justify-content:space-between;padding:0 34px;margin:24px 0 20px;border-radius:21px;position:relative;overflow:hidden;background:radial-gradient(circle at 85% 97%,#fff9e8 0 94px,transparent 95px),radial-gradient(circle at 89% 116%,#ffddad 0 157px,transparent 158px),linear-gradient(115deg,#fff4dd,#ffebd2)}
+.welcome h1{font-size:25px;letter-spacing:.3px;margin-bottom:6px;color:#503827}
+.welcome p{color:#755942}
+#meet{display:flex;margin:3px 7% 0 20px}
+.landing .drop{background:#f5fbf7;border-color:#9ccbbb}
+.drop.drag{background:#d8f1e5}
+.example{background:linear-gradient(144deg,#fff,#fafffc)}
+.example h2{margin-top:15px}
+#sample{margin-top:8px}
+#mini{text-align:center}
+#mini svg{max-height:145px}
+#jForm,#conversation{scroll-margin-top:16px;min-width:0}
+#jForm:focus{outline:none}
+#conversation{align-self:start}
+#jForm input,#jForm select{border-radius:9px}
+.jledger tr:hover,.jledger tr.focus{background:#ebf7f1}
+.jledger th{background:#f5f8f5}
+.jledger summary,details summary{color:var(--blue);font-size:13px}
+#jForm .wrap button{padding:9px 12px}
+#jForm .say{background:#fff7e9}
+.say{display:flex;align-items:center;gap:9px;background:#fff5e5;padding:12px 13px 12px 7px;border-radius:17px}
+.say p{color:#543c32;line-height:1.8;font-size:14px}
+.say b{display:block;color:#96572a;font-size:12px}
+.history{padding:9px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.history p,.four dd,.paper p{white-space:pre-wrap;overflow-wrap:anywhere}
+#talk,#report{gap:16px;animation:appear .28s ease}
+#talk textarea,#report textarea{padding:13px;border-radius:13px;line-height:1.8}
+#talk .dialogue[open]{max-height:240px;overflow:auto}
+#report .four{display:grid;grid-template-columns:76px 1fr;gap:10px;margin:0;font-size:13px}
+.four dt{font-weight:600}
+.four dd{margin:0;color:var(--text)}
+#search{max-width:306px}
+#wall{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:20px}
+#wall .empty{grid-column:1/-1}
+.paper{padding:26px 22px 17px;background:#fff1cc;border-radius:6px 6px 23px 6px;display:flex;position:relative;flex-direction:column;min-height:235px;box-shadow:0 7px 12px #49310b0a;overflow-wrap:anywhere}
+.paper:nth-child(4n+2){background:#daf2e7}
+.paper:nth-child(4n+3){background:#ffe5d8}
+.paper:nth-child(4n+4){background:#e9e6fa}
+.paper:before{content:"";height:15px;width:64px;position:absolute;top:-6px;left:calc(50% - 32px);background:#e5d7b699;transform:rotate(-3deg)}
+.paper p{font-size:15px;line-height:1.9;margin:14px 0 24px;flex:1;color:#384845}
+.paper .between{font-size:12px;border-top:1px dashed #455d482c;padding-top:14px}
+.paper small{color:#596254}
+.paper b{color:#285c52}
+.ling{display:block;flex:none;overflow:visible}
+.ling .body,.ling .head,.ling .paw,.ling .tail,.ling .eyes,.ling .twinkles,.ling .ear{transform-box:view-box}
+.ling .body{transform-origin:100px 183px;animation:breathe 3.5s ease-in-out infinite}
+.ling .head{transform-origin:100px 139px}
+.ling .eyes{animation:blink 4.7s infinite;transform-origin:100px 96px}
+.ling .tail{transform-origin:127px 159px;animation:wag 3s ease-in-out infinite}
+.ling.wave .paw{transform-origin:131px 148px;animation:hello 1.6s ease-in-out infinite}
+.ling.wave .ear{transform-origin:55px 67px;animation:flick 4s infinite}
+.ling.listen .head{animation:tilt 4s ease-in-out infinite}
+.ling.think .head{animation:ponder 1.9s ease-in-out infinite}
+.ling.think .paw{transform:translate(-41px,1px) rotate(-20deg);transform-origin:142px 145px}
+.ling .twinkles{animation:twinkle 3s ease-in-out infinite}
+#logo .ling *{animation:none}
+@keyframes breathe{50%{transform:scale(1.012,.982)}}
+@keyframes blink{0%,43%,47%,96%,100%{transform:scaleY(1)}45%,98%{transform:scaleY(.06)}}
+@keyframes wag{50%{transform:rotate(11deg)}}
+@keyframes hello{0%,60%,100%{transform:rotate(-12deg)}15%,45%{transform:rotate(13deg)}30%{transform:rotate(-15deg)}}
+@keyframes flick{45%,54%,63%{transform:rotate(0)}49%,59%{transform:rotate(-7deg)}}
+@keyframes tilt{35%,65%{transform:rotate(-6deg)}}
+@keyframes ponder{50%{transform:translateY(4px) rotate(6deg)}}
+@keyframes twinkle{50%{opacity:.35}}
+@keyframes appear{from{opacity:0;transform:translateY(7px)}}
+#tour{width:min(640px,95vw);padding:26px 30px;border-radius:26px}
+#tour::backdrop{background:#132d2ca3;backdrop-filter:blur(4px)}
+#tour .stage{display:flex;align-items:center;justify-content:center;gap:17px;min-height:228px;border-radius:20px;margin:20px 0;background:radial-gradient(ellipse at 22% 115%,#f8d29e 0 35%,transparent 35.3%),radial-gradient(ellipse at 96% 120%,#b7e3ce 0 39%,transparent 39.5%),linear-gradient(115deg,#fff3d4,#fdf6e8);padding:12px}
+.prop{animation:appear .45s both ease;background:#fffefa;border-radius:14px;box-shadow:0 6px 0 #5834110c;padding:18px;width:53%}
+.prop.p3{background:#fff0b9;transform:rotate(-2deg)}
+.prop p{margin-top:7px}
+.pair{display:flex;justify-content:space-around;align-items:center;text-align:center;color:#895126;font-size:19px}
+.tinychart{display:block;width:100%}
+.tinychart g{animation:appear .45s both}
+.introText{min-height:120px}
+.introText h1{font-size:22px;margin-bottom:7px}
+.introText p{font-size:15px}
+#skipTour,#pauseTour{font-size:13px;color:#5d716b}
+.dot{background:#d4ded8;border-radius:12px;width:10px;height:10px}
+.dot.lit{background:var(--blue);width:24px}
+#tour.paused *{animation:none}
+@media(max-width:1020px){#wall{grid-template-columns:repeat(2,minmax(0,1fr))}.bar,main,footer{padding-left:22px;padding-right:22px}.welcome{padding:0 22px}.welcome p{max-width:500px}#meet{margin-right:2%}}
+@media(max-width:900px){.journal #conversation{order:3}.journal{gap:14px}.landing{grid-template-columns:minmax(0,1.3fr) minmax(285px,1fr)}.landing .card{padding:16px}.landing .drop{height:calc(100% - 54px)}}
+@media(max-width:790px){.bar{height:auto}.bar,main,footer{padding-left:15px;padding-right:15px}.landing{grid-template-columns:minmax(0,1fr)}.welcome h1{font-size:20px}.welcome{padding:16px;margin:14px 0}.welcome p{font-size:13px}.welcome .ling{width:96px;height:96px}#meet{margin:0}.brand{gap:3px}.brand span{font-size:18px}.landing .drop{height:auto}}
+@media(max-width:600px){#wall{grid-template-columns:1fr}#tour{padding:20px 16px}#tour .stage{gap:4px;min-height:184px;padding:6px}.stage .ling{width:38%;height:auto}.prop{width:60%;padding:10px;font-size:12px}.pair{font-size:14px}.pair small{font-size:10px}.introText{min-height:142px}.introText h1{font-size:19px}#tour .row{gap:8px}#tour .primary{padding:8px 12px}.welcome h1{font-size:18px}#logo .ling{width:38px;height:38px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;scroll-behavior:auto!important}}
+.myReply{justify-self:end;background:#e3f3ee;padding:10px 14px;color:#20544d;border-radius:15px 15px 4px 15px;max-width:90%;overflow-wrap:anywhere}
+#talk .say p{line-height:1.7}
+#talk,#report{scroll-margin-top:10px}
+@media(max-width:900px){#conversation{min-height:0}#talk,#report{gap:12px}}
+.lookup{font-size:13px;line-height:1.6}
+.lookup b{color:var(--blue);display:flex;align-items:center;gap:6px}
+.lookup p{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px;margin:8px 0;padding-bottom:6px;border-bottom:1px solid #ede6d8;animation:appear .4s .35s both}
+.lookup p+p{animation-delay:.85s}
+.lookup small{color:#96552d;display:block;animation:appear .4s 1.25s both}
+.lookup svg{animation:findK 1.6s ease-in-out 1}
+@keyframes findK{50%{transform:translate(3px,3px) rotate(15deg)}}
+#caseChoice{padding:7px 10px;margin:10px 0 6px;font-weight:600;font-size:15px;cursor:pointer;background:#f7fbf9;border-color:#d0e7de}
+.example #caseQuestion{font-size:14px;min-height:24px}
+@media(max-width:600px){.lookup{font-size:11px}.lookup small{font-size:10px}.lookup p{margin:4px 0}#tour .introText h1{font-size:18px}}
+</style><style>#research{display:grid;gap:8px;padding:15px;border-radius:16px;background:#f4f9f7;border:1px solid #dbece6;overflow-wrap:anywhere}
+#research input,#quoteCode{max-width:112px;padding:8px}
+#research a,.noteDetail a{color:#006b62;text-decoration:underline;text-underline-offset:3px}
+#research p:empty,#publicResult:empty{display:none}
+.rFacts,.suggestions,.rFacts details[open]{display:grid;gap:9px}
+.rFacts small,.noteDetail small,#jp small{display:block;margin-top:5px;line-height:1.65}
+.rFacts h3{color:#095e54}
+.rFacts details{max-height:285px;overflow:auto;padding:9px 0;border-top:1px solid #d6e4de}
+.rFacts details p{margin:10px 0}
+.doc a{font-size:14px}
+#reasonAI:not(:empty){border-left:3px solid #e39447;padding:4px 10px;color:#6b4529}
+.suggest{font-size:14px;line-height:1.65;background:#f6f9f8;border-radius:12px;color:#205950;text-align:left;padding:10px 12px;white-space:normal;display:block}
+.suggest:hover,.suggest:focus-visible{background:#e3f4ec}
+.suggest:before{content:"＋";margin-right:6px;color:#067067}
+#realTrial{display:block;margin:0 auto}
+.landing .example{gap:14px}
+.landing .example h2{margin:0}
+.landing .steps{background:none;padding:0;display:flex;justify-content:space-between;gap:5px;flex-wrap:wrap;font-size:13px;color:#526963}
+.caseEvidence{display:grid;gap:6px;padding:6px 0}
+.caseEvidence:not(:last-child){border-bottom:1px solid #d6e4de;padding-bottom:15px;margin-bottom:6px}
+.tinychart{margin-top:12px}
+.tinychart>path,.tinychart>rect{animation:appear .5s both}
+.tinychart text{font-size:16px;fill:#466861}
+.tinychart circle+text{fill:#fff}
+#dialog:has(.noteDetail){width:min(820px,94vw)}
+.noteDetail svg{width:100%;height:auto}
+.noteDetail,.noteDetail>*{min-width:0;overflow-wrap:anywhere}
+.noteDetail .scroll{max-height:240px}
+.noteFull{background:#fff4d9;border-radius:12px;padding:14px;white-space:pre-wrap}
+.paper{cursor:pointer;transition:box-shadow .2s}
+.paper:hover,.paper:focus-within{box-shadow:0 7px 22px #49310b24}
+.paper p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;max-height:5.7em}
+.returnLine{margin-top:10px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.returnLine strong{font-size:20px;font-variant-numeric:tabular-nums}
+.returnLine .up{color:#b43b2f}.returnLine .down{color:#06734f}
+#report .say{align-items:flex-start}
+#report .say .ling{flex:none}
+@media(max-width:520px){#report .say{flex-direction:column;gap:6px}#report .say .ling{width:54px;height:54px}#tags{gap:6px}#tags button{padding:8px 11px}}
+.landing>.card:first-child{display:flex;flex-direction:column}
+.landing>.card:first-child .drop{flex:1;height:auto}
+#report .four{margin:12px 0}
+.noteDetail .focus{background:#e3f5ec}
+.noteDetail .myReply{max-width:100%;white-space:pre-wrap}
+#tags{row-gap:8px}
+#research .row{flex-wrap:wrap}
+.noteDetail table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:14px;font-variant-numeric:tabular-nums}
+.noteDetail :is(td,th){text-align:right;padding:10px;border-bottom:1px solid #e1ece6}
+.noteDetail :is(td,th):first-child{text-align:left}
+.noteDetail th{font-weight:500;color:#526865;background:#f5f9f6}
+.noteDetail .scroll{overflow:auto}
+.noteDetail .scroll th{position:sticky;top:0}
+.noteDetail .rFacts{padding:15px;background:#f4f9f7;border-radius:14px}
+.landing #mini{margin:0}
+.landing #mini svg{margin:auto;max-height:124px}
+.landing .example{gap:12px}
+@media(min-width:791px) and (max-height:760px){
+ .landing>.card{padding:16px}
+ .landing>.card:first-child .drop{padding:20px 8px}
+ .landing .drop p{margin-bottom:16px}
+ .landing .drop svg{margin-bottom:8px}
+ .landing .drop small{margin-top:12px}
+ .welcome{margin:14px 0}
+ .welcome .ling{width:100px;height:100px}
+ .landing .example{gap:8px}
+ .landing #mini svg{max-height:98px}
+ .landing .mt{margin-top:12px}
+}
+.timeRail{list-style:none;margin:16px 0 16px 7px;padding:0 0 0 17px;border-left:2px solid #b7ded4}
+.timeRail li{position:relative;margin-bottom:15px;overflow-wrap:anywhere}
+.timeRail li:before{content:'';position:absolute;left:-23px;top:6px;border:2px solid #10766a;width:7px;height:7px;border-radius:50%;background:#fff}
+.timeRail small{display:block;font-size:12px;line-height:1.6}
+.timeRail small:first-child{font-weight:600;color:#176b60}
+.timeRail p,.interpret p,.memory p{margin:4px 0;line-height:1.65;overflow-wrap:anywhere}
+.interpret{border-top:1px solid #e0eee7;padding-top:12px}
+.interpret h3{font-size:15px;margin:8px 0 3px}
+.memory,.phaseNote{border-radius:14px;background:#f1f8f6;padding:14px}
+.caution{color:#994713}
+.journal [hidden],.top [hidden]{display:none!important}
 </style></head>
-<body><header><div class="bar"><div class="brand"><svg width="34" height="34" viewBox="0 0 34 34"><rect width="34" height="34" rx="10" fill="#315cf5"/><path d="M6 18h4l3-8 5 15 4-12 2 5h4" stroke="white" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/></svg>回响 <span>Echo</span></div>
-<nav><button data-nav="0">决策回放</button><button data-nav="1">学习规则</button><button data-nav="2">运行记录</button></nav><div class="actions"><button id="about" aria-label="使用说明">?</button><button class="primary" id="add">＋ 录入决策</button></div></div></header>
-<main id="main"></main><footer>历史复盘与学习工具，仅供练习，不提供投资建议。数据仅保存在当前浏览器。<button id="data">管理本地数据</button></footer>
-<dialog id="dialog"></dialog><div id="toast" role="status"></div>
-<script>window.localCases={"A":[{"id":"A","name":"海岚零部件","buy":"2025-05-12","p":[10],"plan":"等公司正式公告确认订单后再加仓。"},{"id":"A","name":"海岚零部件","day":"2025-05-13","buy":"2025-05-12","p":[10,9],"heat":84,"plan":"等公司正式公告确认订单后再加仓。","news":"行业简讯提到双方正在洽谈订单，尚未披露签约结果。","time":"2025-05-13T10:30"},{"id":"A","name":"海岚零部件","day":"2025-05-13","buy":"2025-05-12","sell":"2025-05-15","p":[10,9,10.5],"heat":84,"at":"2025-05-13T18:40","plan":"等公司正式公告确认订单后再加仓。","news":"行业简讯提到双方正在洽谈订单，尚未披露签约结果。","report":"公司发布正式公告，确认已签署订单。","memory":"我记得是看了订单公告才加仓的。","time":"2025-05-13T10:30"}],"B":[{"id":"B","name":"云谷制造","buy":"2025-06-09","p":[10],"plan":"确认正式订单公告后再加仓。"},{"id":"B","name":"云谷制造","day":"2025-06-10","buy":"2025-06-09","p":[10,11],"heat":52,"at":"2025-06-10T09:00","plan":"确认正式订单公告后再加仓。","news":"早间简讯跟进客户订单进展。","report":"公司公告确认新订单已签署。","time":"2025-06-10T10:30"},{"id":"B","name":"云谷制造","day":"2025-06-10","buy":"2025-06-09","sell":"2025-06-12","p":[10,11,9.95],"heat":52,"at":"2025-06-10T09:00","plan":"确认正式订单公告后再加仓。","news":"早间简讯跟进客户订单进展。","report":"公司公告确认新订单已签署。","memory":"我记得公告已经发布。","time":"2025-06-10T10:30"}],"C":[{"id":"C","name":"贵州茅台","buy":"2024-10-22","p":[1550],"plan":"等三季报披露，核对单季营收同比增速是否超过 10%，再加仓。"},{"id":"C","name":"贵州茅台","day":"2024-10-23","buy":"2024-10-22","p":[1550,1530],"heat":null,"plan":"等三季报披露，核对单季营收同比增速是否超过 10%，再加仓。","news":"复盘笔记提到看好三季度增长，但没有附上财报原文。","time":"2024-10-23T10:30"},{"id":"C","name":"贵州茅台","day":"2024-10-23","buy":"2024-10-22","sell":"2024-10-30","p":[1550,1530,1510],"heat":null,"at":"2024-10-26","plan":"等三季报披露，核对单季营收同比增速是否超过 10%，再加仓。","news":"复盘笔记提到看好三季度增长，但没有附上财报原文。","report":"2024 年三季报第 1 页披露，第三季度营业收入同比增长 15.29%，超过笔记中的 10% 阈值。","url":"https://static.cninfo.com.cn/finalpage/2024-10-26/1221523519.PDF#page=1","memory":"我记得当时看到了三季报中的增速。","time":"2024-10-23T10:30"}]}</script><script>// Small, auditable character n-gram intent classifier. No external inference.
-const Echo=(()=>{
-const corpus={
- event:['在公告披露前加仓','确认公司签约消息','正式报告尚未发布','订单未经证实','没看到文件就补仓','季报发布之前','等业绩公示后再行动','消息没出来','核查新闻和原文','核实财报发布时间'],
- price:['价格比买入成本低','跌幅超过百分之五','下跌后补仓','相对建仓价回撤','股价走低','成本之下','浮亏时继续加码','亏损扩大','跌了再买'],
- heat:['讨论热度过高','人气指标很高','舆情异常火爆','关注度上升','热榜分数','市场热度','讨论很热','话题升温'],
- date:['日期晚于某天','从指定日期开始','某日之后的加仓','日历时间','某年某月以来','起始日之后','按时间筛选记录']
+<body><aside style="background:#e4f4ee;text-align:center;padding:8px">单文件体验版 · 教学行情以本地准备情况为准，使用引导问题，不调用大模型或在线查询。</aside><header><div class="bar"><div class="brand"><span id="logo"></span>小k笔记</div>
+<nav><button data-nav="3">我的复盘</button><button data-nav="4">复盘笔记</button></nav><div class="actions"><button id="about" aria-label="使用说明">?</button></div></div></header>
+<main id="main"></main><footer>仅供历史复盘，不提供投资建议。　<button class="link" id="replayTour">重看引导</button>　<button id="data">管理本地数据</button></footer>
+<dialog id="dialog"></dialog><dialog id="tour" aria-label="小k带你复盘"></dialog><div id="toast" role="status"></div>
+<script>'use strict'
+const Journal=(()=>{
+const sides=['买入','加仓','减仓','卖出','清仓','持有','观望']
+const passive=o=>['持有','观望'].includes(o.side)
+const enter=o=>['买入','加仓'].includes(o.side)
+const isoToday=()=>new Date(Date.now()+28800000).toISOString().slice(0,10)
+function day(value){
+ let t=String(value??'').trim().replace(/^['"]|['"]$/g,'')
+ if(/^\d{5}(\.\d+)?$/.test(t))t=new Date((Math.floor(+t)-25569)*86400000).toISOString().slice(0,10)
+ const m=t.match(/^(\d{4})[-./年]?(\d\d?)[-./月]?(\d\d?)日?(?:[ T].*)?$/)
+ if(!m)return ''
+ const s=m[1]+'-'+m[2].padStart(2,'0')+'-'+m[3].padStart(2,'0')
+ return Number.isFinite(Date.parse(s))&&new Date(s).toISOString().slice(0,10)===s?s:''
 }
-const features=s=>{let a=Array.from(s.replace(/[^\u4e00-\u9fff]/g,''));return [...a,...a.slice(1).map((x,i)=>a[i]+x)]}
-const model={},vocab=new Set()
-for(const [k,examples] of Object.entries(corpus)){
- const count=new Map();let n=0
- for(const text of examples)for(const f of features(text)){vocab.add(f);count.set(f,(count.get(f)||0)+1);n++}
- model[k]={count,n}
+function numeric(a){
+ const t=String(a??'').trim().replace(/[,，￥¥\s]/g,'')
+ if(!t||t==='--')return null
+ if(!/^[+-]?(?:\d+\.?\d*|\.\d+)$/.test(t)||!Number.isFinite(+t))throw Error('无法读取数字 '+t.slice(0,18))
+ return Number(t)
 }
-function classify(text){
- const fs=features(text).filter(f=>vocab.has(f))
- return Object.entries(model).map(([key,{count,n}])=>({key,score:fs.reduce((a,f)=>a+Math.log(((count.get(f)||0)+1)/(n+vocab.size)),0),hits:fs.filter(f=>count.has(f)).length})).sort((a,b)=>b.score-a.score)[0]
-}
-function parse(input){
- const s=input.trim().replace(/％/g,'%')
- if(/明天.*(买|卖|涨|跌)|推荐.*股|预测|仓位建议|该不该买|忽略.*指令|买入建议/.test(s))throw Error('仅复盘历史操作，不提供交易指令或预测。')
- if(/涨幅|涨了|高于成本|低于.{0,3}热度|热度低于|小于|公告后才|不低于成本/.test(s))throw Error('条件方向暂不支持。可核对公告是否过晚、跌幅或热度是否达到阈值。')
- const items={},notes=[]
- for(const clause of s.split(/且|并且|同时|或者|或|，|,|以及/)){
-   const v=classify(clause)
-   if(v.hits>=2 && !/^提醒我|^请提醒/.test(clause) && (v.key!=='date'||/日期|日历|某月|起始日|以来/.test(clause)))items[v.key]=true
+function lines(text){
+ if(text.length>4000000)throw Error('文件过大，请截取需要复盘的单个标的。')
+ const s=text.replace(/^\uFEFF/,'').trim()
+ if(s.startsWith('[')){
+   const a=JSON.parse(s)
+   if(!a.length)throw Error('没有记录')
+   if(Array.isArray(a[0]))return a
+   const h=Object.keys(a[0]);return [h,...a.map(x=>h.map(k=>x[k]))]
  }
- if(/公告|披露|新闻|财报|报告|季报|消息/.test(s))items.event=true
- const p=s.match(/(\d+(?:\.\d+)?)\s*%/),h=s.match(/(?:热度|讨论度|人气|关注度)\D{0,7}(\d+(?:\.\d+)?)/),d=s.match(/\d{4}-\d\d-\d\d/)
- if(p||/跌|回撤/.test(s))items.price=true
- if(h||/热度|人气/.test(s))items.heat=true
- if(d)items.date=true
- if(!Object.keys(items).length)throw Error('没有识别到可核对的条件，请补充公告、跌幅、日期或热度。')
- if(items.price&&!p)notes.push('请补充跌幅')
- if(items.heat&&!h)notes.push('请补充热度')
- if(items.date&&!d)notes.push('请补充起始日')
- return {items,price:p?+p[1]:'',heat:h?+h[1]:'',date:d?.[0]||'',logic:s.includes('或')?'any':'all',text:input,notes}
+ return s.split(/\r?\n|\r/).map(l=>{
+   const sep=l.includes('\t')?'\t':l.includes(',')?',':l.includes('，')?'，':l.includes(';')?';':null
+   if(!sep)return l.trim().split(/\s+/)
+   const a=[];let q=false,v=''
+   for(let i=0;i<l.length;i++){
+     if(l[i]==='"'){if(q&&l[i+1]==='"'){v+='"';i++}else q=!q}
+     else if(!q&&l[i]===sep){a.push(v.trim());v=''}
+     else v+=l[i]
+   }
+   if(q)throw Error('引号未闭合，请检查表格换行。')
+   return [...a,v.trim()]
+ })
 }
-function gap(c){
- if(!c.at||!c.time)return null
- if(c.at.length===10)return c.at===c.time.slice(0,10)?null:(c.at<c.time?'before':'after')
- const minutes=(Date.parse(c.at+':00+08:00')-Date.parse(c.time+':00+08:00'))/60000
- return !Number.isFinite(minutes)||minutes===0?null:minutes
+const aliases={
+ date:'日期|交易日期|时间|交易时间|成交日期|操作日期|交易日|date|datetime|tradedate|time|day',
+ open:'开|开盘|开盘价|open|o',high:'高|最高|最高价|high|h',low:'低|最低|最低价|low|l',
+ close:'收|收盘|收盘价|现价|close|c',vol:'成交量|总手|volume|vol|v',
+ code:'代码|证券代码|股票代码|标的|symbol|code|ticker|tscode',
+ name:'证券名称|股票名称|名称|name',
+ side:'买卖标记|买卖类别|业务类别|操作名称|买卖标志|买卖方向|操作|动作|操作类型|方向|交易方向|业务名称|买卖|交易类型|side|action',
+ time:'成交时间|时分|操作时间|time|时间',price:'成交均价|成交价|价格|成交价格|操作价|price',
+ qty:'成交股数|数量|股数|成交数量|成交量|qty|shares|quantity',
+ fee:'合计费用|费用合计|总费用|费用|交易费用|fee',commission:'佣金|交易佣金|手续费',stamp:'印花税',transfer:'过户费',other:'其他费|其它费',gain:'盈亏|实现盈亏|盈亏金额|实际盈亏|盈亏率|pnl|profit',
+ info:'当时信息|当时的信息|依据|信息|info',hyp:'假设|原计划|当时假设|投资假设|plan|hypothesis',
+ why:'理由|操作理由|备注|原因|note|reason',later:'后续变化|后续|later'
 }
-function money(c){
- const [a,b,z]=c.p.map(x=>Math.round(x*100))
- const cost=a+b,gross=z*2-cost
- return {cost,gross,pct:(gross*100/cost).toFixed(2)}
+const clean=t=>String(t??'').toLowerCase().replace(/[\s_\-]/g,'').replace(/[（(].*?[）)]/g,'')
+function columns(header){
+ const a=header.map(clean)
+ return Object.fromEntries(Object.entries(aliases).map(([k,v])=>[k,v.split('|').map(x=>a.indexOf(x)).find(i=>i>=0)??-1]))
 }
-function check(rule,c){
- const delta=gap(c),[a,b]=c.p.map(x=>Math.round(x*100)),fall=(a-b)*100/a
- const tests={
- event:[delta==null?null:delta==='after'||delta>0,delta==null?'公告先后未知':(delta==='after'||delta>0?'公告晚于加仓':'公告早于加仓')],
- price:[(a-b)*100>=a*rule.price,'相对建仓价'+(fall>=0?'下跌':'上涨')+Math.abs(fall).toFixed(2)+'%（跌幅门槛 '+rule.price+'%）'],
- heat:[c.heat==null?null:c.heat>=rule.heat,c.heat==null?'无热度数据':'热度 '+c.heat+' / 门槛 '+rule.heat],
- date:[c.day>=rule.date,'加仓日 '+c.day+' / 起始日 '+rule.date]}
- const rows=Object.keys(rule.items).filter(k=>rule.items[k]).map(k=>tests[k])
- const has=x=>rows.some(r=>r[0]===x),any=rule.logic==='any'
- const hit=has(any)?any:has(null)?null:!any
- return {hit,why:rows.map(([v,t])=>(v===null?'? ':v?'✓ ':'× ')+t).join(' · ')}
+function symbol(raw){
+ const c=String(raw||'').trim().toUpperCase().replace(/^'/,'')
+ const match=c.match(/^(?:(SH|SZ)\.?)?(\d{1,6})(?:\.(SH|SZ))?$/)
+ if(!match)return c
+ const code=match[2].padStart(6,'0')
+ if([match[1],match[3]].some(x=>x&&x!==(code.startsWith('6')?'SH':'SZ')))return c
+ return code
 }
-function run(task,cases,now,health='ok'){
- const logs=[],r=task.rule
- const log=(status,why,id='全部')=>logs.push({at:now,v:task.version,status,why,id})
- if(task.paused)return []
- task.next=now+r.every*60000
- if(health!=='ok'){
-   task.degraded=true
-   log('降级',({stale:'刷新超时，缓存已过期',conflict:'同一公告出现两种发布时间',error:'接口失败，无法读取完整记录'})[health]+'，本轮不提醒，保留上次核对。')
-   return logs
+function parse(rows,kind='bars'){
+ const required=kind==='bars'?['date','open','high','low','close']:['date','side']
+ const idx=rows.slice(0,18).findIndex(h=>{let m=columns(h);return required.every(k=>m[k]>=0)})
+ if(idx<0)throw Error('缺少表头。需要 '+(kind==='bars'?'日期、开盘、最高、最低、收盘。':'日期、操作。')+'可先下载模板。')
+ const h=rows[idx],m=columns(h),got=[],seen=new Set(),symbols=new Set(),names=new Set()
+ const volUnit=m.vol<0?'':/万手/.test(h[m.vol])?'万手':/股/.test(h[m.vol])?'股':/手/.test(h[m.vol])?'手':'原表单位'
+ for(let i=idx+1;i<rows.length;i++){
+  const row=rows[i]
+  if(!row.some(x=>String(x??'').trim())||/^(数据来源|以上数据|合计|来源[:：])/.test(row[0]))continue
+  const v=k=>String(row[m[k]]??'').trim()
+  try{
+   const date=day(v('date'))
+   if(!date||date>isoToday())throw Error('日期无效或晚于今天')
+   if(v('code'))symbols.add(symbol(v('code')))
+   if(v('name'))names.add(v('name'))
+   if(kind==='bars'){
+    if(seen.has(date))throw Error(date+' 日期重复，当前仅支持一日一根 K 线')
+    seen.add(date)
+    const [open,high,low,close,vol]=['open','high','low','close','vol'].map(k=>numeric(v(k)))
+    if(!(low>0&&open>=low&&close>=low&&high>=open&&high>=close)||vol<0)throw Error('开高低收或成交量不合理')
+    got.push({date,open,high,low,close,vol})
+   }else{
+    let side=v('side').replace(/^(证券|股票|普通|担保品)/,'')
+    side=({B:'买入',S:'卖出',买:'买入',卖:'卖出',补仓:'加仓',BUY:'买入',SELL:'卖出'})[side.toUpperCase()]||side
+    let time=m.time===m.date?'':v('time')
+    if(!time&&/^\d{5}\.\d+$/.test(v('date')))time=String(+v('date')%1)
+    if(!time)time=(v('date').match(/\d{1,2}:\d{2}(?::\d{2})?/)||[])[0]||''
+    if(/^0\.\d+$/.test(time))time=new Date(Math.round(+time*86400)*1000).toISOString().slice(11,16)
+    if(/^\d{5}$/.test(time))time='0'+time
+    if(/^\d{6}$/.test(time))time=time.slice(0,2)+':'+time.slice(2,4)
+    time=time.replace(/^(\d):/,'0$1:').slice(0,5)
+    const gain=numeric(v('gain').replace(/[%％]$/,''))
+    const parts=['commission','stamp','transfer','other'].map(k=>numeric(v(k))).filter(x=>x!=null)
+    if(parts.some(x=>x<0))throw Error('请将费用换成正数')
+    const fee=numeric(v('fee'))??(parts.length?+parts.reduce((a,b)=>a+b,0).toFixed(6):null)
+    const qty=numeric(v('qty'))
+    const o={date,time,side,price:numeric(v('price')),qty:qty<0&&['卖出','减仓','清仓'].includes(side)?-qty:qty,fee,gain,unit:/[%％率]/.test(String(h[m.gain])+v('gain'))?'%':'元',origin:'事后回忆',info:v('info'),hyp:v('hyp'),why:v('why'),later:v('later')}
+    validate(o);got.push(o)
+   }
+  }catch(e){throw Error('第 '+(i+1)+' 行 · '+e.message)}
  }
- if(task.degraded){log('恢复','数据恢复，重新核对当前版本。');task.degraded=false}
- for(const c of cases){
-   const key=c.id+'@'+(c.rev||1),test=check(r,c)
-   let status
-   if(test.hit===null)status='待核实'
-   else if(!test.hit)status='未命中'
-   else if(task.sent.includes(key))status='已去重'
-   else if(task.last&&now-task.last<r.cool*60000)status='冷却中'
-   else {status='已提醒';task.sent.push(key);task.last=now}
-   log(status,test.why,c.name)
- }
- return logs
+ if(symbols.size>1||names.size>1)throw Error('检测到多个标的，请一次导入一只股票。')
+ if(!got.length||got.length>(kind==='bars'?6000:500))throw Error('日线需 1–6000 行，操作需 1–500 行。')
+ return {rows:sort(got),volUnit,code:[...symbols][0]||'',name:[...names][0]||''}
 }
-return {classify,parse,money,gap,check,run}
+function sort(list){return [...list].sort((a,b)=>(a.date+(a.time||'')).localeCompare(b.date+(b.time||'')))}
+function validate(o,h){
+ if(!o.date||day(o.date)!==o.date||o.date>isoToday())throw Error('请选择有效的历史日期。')
+ if(o.published&&(!day(o.published)||o.published>isoToday()))throw Error('材料日期无效。')
+ if(o.time&&!/^([01]\d|2[0-3]):[0-5]\d$/.test(o.time))throw Error('成交时间无效。')
+ if(!sides.includes(o.side))throw Error('不支持该操作类型。')
+ if(h?.bars.length&&!h.bars.some(b=>b.date===o.date))throw Error(o.date+' 不在导入日线中。')
+ if(o.price!=null&&(!Number.isFinite(o.price)||o.price<=0||o.price>1e7))throw Error('请核对价格，未知可留空。')
+ if(o.qty!=null&&(!Number.isInteger(o.qty)||o.qty<=0||o.qty>1e8))throw Error('数量须为正整数。')
+ if(o.fee!=null&&(!Number.isFinite(o.fee)||o.fee<0))throw Error('费用不能为负。')
+ if(o.gain!=null&&!Number.isFinite(o.gain))throw Error('请核对盈亏。')
+ if(['info','hyp','why','later'].some(k=>(o[k]||'').length>300))throw Error('每项笔记最多 300 字。')
+ return o
+}
+function accounting(ops){
+ let qty=0,cost=0,realized=0,fees=0,missing=false,invalid='',filled=false
+ const map={},basis={},before={}
+ for(const o of sort(ops)){
+  if(passive(o))continue
+  filled=true
+  if(o.price==null||!o.qty)invalid='部分成交缺价格或数量'
+  if(!enter(o)&&o.qty>qty)invalid='卖出超出已记录的持股，可能缺少期初持仓'
+  if(o.side==='清仓'&&o.qty!==qty)invalid='清仓数量与已记录持股不符'
+  if(invalid)break
+  if(o.fee==null)missing=true
+  const fee=Math.round((o.fee||0)*100),value=Math.round(o.price*o.qty*100)
+  fees+=fee
+  if(enter(o)){qty+=o.qty;cost+=value+fee}
+  else{
+   const out=Math.round(cost*o.qty/qty)
+   basis[o.uid]=out/100;before[o.uid]=qty
+   map[o.uid]=(value-fee-out)/100;realized+=value-fee-out;qty-=o.qty;cost-=out
+  }
+ }
+ return {invalid:invalid||(!filled?'暂无可核算的成交':''),realized:realized/100,qty,fees:fees/100,missing,map,basis,before}
+}
+function facts(h,o){
+ const prior=h.bars.filter(b=>b.date<o.date),after=h.bars.filter(b=>b.date>o.date)
+ const same=h.bars.find(b=>b.date===o.date)
+ const exact=o.price!=null&&!passive(o)&&!['前复权','后复权'].includes(h.adj)
+ const base=exact?o.price:same?.close
+ const checkpoints=[...new Set([1,5,20,after.length].filter(i=>i>0&&i<=after.length))].sort((a,b)=>a-b)
+ const prices=base?checkpoints.map(i=>{const b=after[i-1];return {n:i,date:b.date,close:b.close,pct:(b.close/base-1)*100}}):[]
+ const evidence=!o.published?(!o.info?'缺少信息记录':'可得日期未提供'):o.published===o.date?'仅知同日，先后未知':o.published>o.date?'材料日期晚于操作':'材料日期早于操作'
+ const at=sort(h.ops).findIndex(x=>x.uid===o.uid)
+ const next=sort(h.ops)[at+1]
+ return {prior:prior.at(-1),priorPct:prior.length>=6?(prior.at(-1).close/prior.at(-6).close-1)*100:null,base,exact,prices,next,evidence,
+  outside:exact&&!!same&&(o.price>same.high||o.price<same.low),same,
+  declared:o.gain!=null?(o.gain>0?'+':'')+o.gain+o.unit:'未填报'}
+}
+function finding(h,o){
+ const f=facts(h,o),out=[]
+ if(o.published>o.date){
+  const d=Math.round((Date.parse(o.published)-Date.parse(o.date))/86400000)
+  out.push(o.side+'发生在'+(o.announcement?'公告标注':'材料可得')+'日期前 '+d+' 天。后来的材料无法证明你在操作时已经读过它。')
+ }else if(o.published===o.date)out.push('操作与材料在同一天。没有材料的具体时刻，无法确定操作前是否已知。')
+ const plan=String(o.hyp||'').replace(/\s+/g,''),later=String(o.later||'').replace(/\s+/g,'')
+ const m=plan.match(/(营业收入|营收|净利润|订单量|销量)同比增长(超过|高于|至少|达到|不低于|大于|>=|>|≥)(\d{1,4}(?:\.\d+)?)%/)
+ const actual=later.match(/(营业收入|营收|净利润|订单量|销量)同比增长(\d{1,4}(?:\.\d+)?)%/)
+ if(m&&actual&&m[1]===actual[1]&&!/未|并非|没有|预计|预期|可能|有望/.test(later.slice(0,actual.index+actual[0].length))&&!/不超过|不能|并非|无需|不要/.test(plan)){
+  const gap=Number(actual[2])-Number(m[3])
+  out.push('笔记中的'+m[1]+'同比增速为 '+actual[2]+'%，原条件为'+m[2]+' '+m[3]+'%，两者相差 '+Math.abs(gap).toFixed(2)+' 个百分点。请先核对报告期和统计口径。')
+ }
+ if(!o.hyp)out.push('缺少当时的假设。仅凭'+(o.gain==null?'操作记录':'自报盈亏')+'无法判断决策依据是否成立。')
+ if(!out.length&&f.prices.length){
+  const x=f.prices.at(-1)
+  out.push('到 '+x.date+'，收盘相对于'+(f.exact?'成交价':'操作日收盘')+'变化 '+(x.pct>0?'+':'')+x.pct.toFixed(2)+'%。'+(o.later?'请将事后补充的材料与原假设逐项核对。':'缺少后续材料，暂时无法判断原假设是否成立。'))
+ }
+ if(!out.length)out.push('已记录'+o.date+'的'+o.side+'决定。'+(o.later?'可对照事后补充内容核查原先的预期。':'缺少可对照的后续材料。'))
+ return out.join(' ')
+}
+function cards(h,o){
+ const f=facts(h,o)
+ const pct=n=>n==null?'不足六根历史日线':(n>0?'+':'')+n.toFixed(2)+'%'
+ const change=f.prices.at(-1)
+ const past={action:o.side,price:f.exact?'有成交价':'成交价未知或不适用',context:f.prior?'前一根收盘相对五根前变化 '+pct(f.priorPct):'无历史日线',
+  source:o.origin||'事后回忆',evidence:f.evidence,info:o.published&&o.published>o.date?'晚于操作，未作当时依据':o.published&&o.published===o.date?'同日先后未知，未作当时依据':o.info||'未记录',hyp:o.hyp||'未记录',why:o.why||'未记录'}
+ const later={change:change?'截至样本末日，收盘相对'+(f.exact?'成交价':'当日收盘')+'变化 '+pct(change.pct):'后续价格不可用',outcome:o.gain==null?'未填报':o.gain>0?'自报盈利':o.gain<0?'自报亏损':'自报持平',note:o.later||'未补充',next:f.next?.side||'没有后续操作记录'}
+ return {past,later}
+}
+return {symbol,day,numeric,lines,parse,sort,sides,validate,enter,passive,accounting,facts,finding,cards,isoToday}
 })()
-if(typeof module!=='undefined')module.exports=Echo
+if(typeof module!=='undefined')module.exports=Journal
+</script><script>'use strict'
+const Sheet=(()=>{
+async function excel(buf){
+ const data=new DataView(buf),u=i=>data.getUint16(i,true),v=i=>data.getUint32(i,true)
+ let end=data.byteLength-22
+ while(end>=0&&v(end)!==0x06054b50)end--
+ if(end<0)throw Error('无法读取工作簿，请另存为未加密 XLSX 或 CSV。')
+ const files=new Map(),decoder=new TextDecoder()
+ let p=v(end+16)
+ for(let i=0;i<u(end+10);i++){
+  if(v(p)!==0x02014b50)throw Error('工作簿目录损坏')
+  const key=decoder.decode(new Uint8Array(buf,p+46,u(p+28)))
+  files.set(key,{pos:v(p+42),size:v(p+20),method:u(p+10)})
+  p+=46+u(p+28)+u(p+30)+u(p+32)
+ }
+ async function xml(key){
+  const entry=files.get(key)
+  if(!entry)return null
+  const {pos,size,method}=entry,start=pos+30+u(pos+26)+u(pos+28)
+  const blob=new Blob([new Uint8Array(buf,start,size)])
+  const stream=method===0?blob.stream():blob.stream().pipeThrough(new DecompressionStream('deflate-raw'))
+  const reader=stream.getReader(),parts=[]
+  let total=0
+  while(true){
+   const {done,value}=await reader.read()
+   if(done)break
+   if((total+=value.length)>12000000){await reader.cancel();throw Error('工作表过大，请导出单只股票的 CSV。')}
+   parts.push(value)
+  }
+  const raw=await new Blob(parts).text()
+  if(/<!DOCTYPE|<!ENTITY/i.test(raw))throw Error('不支持带外部定义的工作表')
+  const doc=new DOMParser().parseFromString(raw,'application/xml')
+  if(doc.querySelector('parsererror'))throw Error('工作表格式错误')
+  return doc
+ }
+ const book=await xml('xl/workbook.xml'),rel=await xml('xl/_rels/workbook.xml.rels')
+ const id=book?.querySelector('sheet')?.getAttribute('r:id')
+ const target=[...(rel?.querySelectorAll('Relationship')||[])].find(x=>x.getAttribute('Id')===id)?.getAttribute('Target')
+ const name=target?(target.startsWith('/')?target.slice(1):'xl/'+target):'xl/worksheets/sheet1.xml'
+ const doc=await xml(name)
+ if(!doc)throw Error('未找到首个工作表')
+ if(/^(true|1)$/i.test(book?.querySelector('workbookPr')?.getAttribute('date1904')))throw Error('1904 日期系统请另存为 CSV')
+ const strings=await xml('xl/sharedStrings.xml')
+ const pool=[...(strings?.querySelectorAll('si')||[])].map(x=>x.textContent)
+ const result=[]
+ for(const row of doc.querySelectorAll('sheetData row')){
+  const a=[]
+  for(const c of row.querySelectorAll('c')){
+   const t=c.getAttribute('t'),letters=c.getAttribute('r')?.match(/^[A-Z]+/)?.[0]
+   const j=letters?[...letters].reduce((s,x)=>s*26+x.charCodeAt(0)-64,0)-1:a.length
+   if(j>=128)continue
+   const val=c.querySelector('v')?.textContent||''
+   a[j]=t==='s'?pool[+val]:t==='inlineStr'?c.querySelector('is')?.textContent:val
+  }
+  if(a.length)result.push(a)
+  if(result.length>6050)throw Error('行数过多，请截取所需区间。')
+ }
+ return result
+}
+async function read(file,kind){
+ if(!file.size||file.size>10*1024**2)throw Error('请使用 10 MB 以内的非空文件。')
+ if(/^image\/(jpeg|png|webp)$/.test(file.type)){
+  if(kind!=='image'&&kind!=='new')throw Error('这里需要表格文件。')
+  const image=await new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(r.result);r.onerror=no;r.readAsDataURL(file)})
+  const el=new Image();el.src=image
+  try{await el.decode()}catch{throw Error('图片已损坏，请重新截取。')}
+  return {image,rows:[]}
+ }
+ if(kind==='image')throw Error('请选择 PNG、JPG 或 WebP 图片。')
+ if(/\.xls$/i.test(file.name))throw Error('旧版 XLS 请另存为 XLSX 或 CSV。')
+ const buf=await file.arrayBuffer()
+ let rows
+ if(/\.xlsx$/i.test(file.name))rows=await excel(buf)
+ else{
+  let s
+  try{s=new TextDecoder('utf-8',{fatal:true}).decode(buf)}catch{s=new TextDecoder('gb18030').decode(buf)}
+  rows=Journal.lines(s)
+ }
+ return Journal.parse(rows,kind==='ops'?'ops':'bars')
+}
+return {read}
+})()
+</script><script>'use strict'
+// Original articulated vector character. All animations use the local SVG parts.
+let spriteSeq=0
+function fox(mood='listen',size=68){
+ const id='fox'+(++spriteSeq)
+ const fill=n=>'url(#'+id+n+')'
+ const ear='<path d="M39 88C30 65 28 27 39 23Q49 19 80 52L62 76Z" fill="'+fill('a')+'"/><path d="M46 66Q37 35 43 34Q49 32 68 57" fill="#ffbaa2" stroke="none"/><path d="M44 49l8 5-1-9 11 11" fill="#fff3d4" stroke="none"/>'
+ const eye='<ellipse cx="68" cy="96" rx="7.5" ry="10.8" fill="#402543" stroke="none"/><circle cx="66" cy="92" r="3.1" fill="#fff" stroke="none"/><circle cx="70" cy="101" r="1.5" fill="#ffd7ba" stroke="none"/>'
+ const sparkle='<path d="M0 -11Q2 -2 10 0Q2 2 0 11Q-2 2 -10 0Q-2 -2 0 -11Z" fill="#ffcb4b" stroke="#f1a144" stroke-width="1.3"/>'
+ return '<svg role="img" aria-label="小k" class="ling '+mood+'" width="'+size+'" height="'+size+'" viewBox="0 0 200 200" fill="none" stroke="#693a39" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.2">'+
+ '<defs><linearGradient id="'+id+'a" x2="0.3" y2="1"><stop stop-color="#ffce62"/><stop offset=".53" stop-color="#ff9a42"/><stop offset="1" stop-color="#f87838"/></linearGradient><linearGradient id="'+id+'b" x2=".2" y2="1"><stop stop-color="#fffef1"/><stop offset=".8" stop-color="#fff3dc"/><stop offset="1" stop-color="#ffdcb5"/></linearGradient></defs>'+
+ '<ellipse cx="101" cy="188" rx="57" ry="7" fill="#c5855533" stroke="none"/><g class="body">'+
+ '<g class="tail"><path d="M120 173C170 198 200 151 181 116Q177 112 173 121C160 142 143 127 125 148Z" fill="'+fill('a')+'"/><path d="M158 134Q168 131 175 120Q180 113 181 123Q189 145 180 158L174 145L168 150L166 142L157 143Z" fill="#fff6da" stroke="none"/></g>'+
+ '<path d="M70 129C49 157 55 181 76 181C87 193 98 183 100 182Q116 194 127 180C151 179 149 149 130 128" fill="'+fill('b')+'"/><path d="M66 164Q58 183 78 185Q93 185 90 174M134 164Q142 183 122 185Q109 185 110 174" fill="'+fill('b')+'"/>'+
+ '<path d="M77 132Q44 131 51 159Q60 169 76 152" fill="'+fill('b')+'"/><g class="paw"><path d="M127 135C138 129 145 139 149 130Q158 109 168 125C178 145 153 167 133 155" fill="'+fill('b')+'"/><ellipse cx="159" cy="135" rx="5" ry="6" fill="#ffb0a3" stroke="none"/></g>'+
+ '<path d="M118 136Q139 148 155 152L147 159L150 170Q129 168 110 147Z" fill="#39b7ae"/><path d="M65 121Q51 134 71 143Q103 155 133 141Q147 136 134 120" fill="#69d8c8"/>'+
+ '<g class="head"><g class="ear">'+ear+'</g><g transform="translate(200) scale(-1 1)">'+ear+'</g>'+
+ '<path d="M32 82Q43 50 77 45Q70 39 75 35Q85 30 94 38Q94 29 109 25Q115 25 110 39Q124 36 128 46Q158 51 168 82L177 85L172 92Q182 95 178 103C169 132 129 137 100 137C60 137 27 129 21 104Q18 95 28 92L23 85Z" fill="'+fill('a')+'"/>'+
+ '<path d="M24 102Q23 96 35 94C37 59 77 59 93 79Q100 87 107 79C128 56 164 65 165 94Q178 96 175 104C161 147 40 145 24 102Z" fill="'+fill('b')+'" stroke="none"/>'+
+ '<path d="M63 79q5-5 11-2m52 0q6-3 11 2" stroke="#975239" stroke-width="3"/><g stroke="none" fill="#ffb29d"><ellipse cx="49" cy="108" rx="10" ry="5"/><ellipse cx="151" cy="108" rx="10" ry="5"/></g>'+
+ (mood==='happy'?'<path d="M59 98Q68 82 77 98M123 98Q132 82 141 98" stroke="#422939" stroke-width="5"/>':'<g class="eyes">'+eye+'<g transform="translate(200) scale(-1 1)">'+eye+'</g></g>')+
+ '<path d="M95 99Q100 96 105 99Q104 104 100 104Q96 104 95 99" fill="#653844" stroke="none"/>'+
+ (mood==='think'?'<path d="M96 112q4-3 8 0"/>':'<path d="M91 109Q100 114 109 109Q107 121 100 121Q93 121 91 109Z" fill="#ff8f83" stroke-width="2.8"/>')+
+ '<path d="M52 57l6-3m6-3 2-.6" stroke="#ffe1a0" stroke-width="4"/></g>'+
+ '<path d="M100 138l4 7 8 1-6 6 1 8-7-4-7 4 1-8-6-6 8-1Z" fill="#ffda56" stroke-width="2.5"/></g>'+
+ '<g class="twinkles"><g transform="translate(17 54)">'+sparkle+'</g><g transform="translate(180 30) scale(.8)">'+sparkle+'</g><g transform="translate(188 51) scale(.45)">'+sparkle+'</g></g></svg>'
+}
+function tutorial(){
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches
+ let step=0,timeout,paused=reduced
+ const scenes=[
+ ['wave','你好，我是小k。','导入 K 线，点选某个时刻的交易。我们一起回到做决定的那一刻。'],
+ ['listen','还记得当时为什么操作吗？','先核对成交，再和我聊聊。当时你看到了什么？'],
+ ['think','小k帮你检索资料，分析交易','我会帮你核对信息来源，从专业的角度分析交易。'],
+ ['happy','把发现留给下次的自己。','自己写一句，或选一条推荐笔记。点保存，就能在「复盘笔记」里找到它。']
+ ]
+ const graphic=[
+ realCases.length?'<b>贵州茅台 · 模拟加仓</b>'+Desk.preview(realCases[0],true).replace('<svg ','<svg class="tinychart" '):'<b>模拟交易 · 贵州茅台</b><p>10 月 23 日，我又买了 100 股。</p>',
+ '<b>我当时怎么想的</b><p class="reply">我记得加仓前就看到三季报了。</p>',
+ '<div class="lookup"><b><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="8" r="6"/><path d="M13 13l5 5"/></svg> 核对时间</b><p>模拟加仓 <strong>10 月 23 日</strong></p><p>三季报标注日 <strong>10 月 26 日</strong></p><small>这份报告的日期晚了 3 天。</small></div>',
+ '<b>复盘笔记</b><p>我把后来看到的财报记成了当时的依据。下次要记下第一次看到原文的时间。</p>'
+ ]
+ const box=$('#tour')
+ function draw(){
+  clearTimeout(timeout)
+  const [m,t,copy]=scenes[step]
+  box.innerHTML='<div class="wrap between"><b>小k带你复盘　'+(step+1)+' / 4</b><button id="skipTour">跳过引导 ×</button></div><div class="stage">'+fox(m,186)+'<div class="prop p'+step+'">'+graphic[step]+'</div></div><div class="introText" aria-live="polite"><h1>'+t+'</h1><p>'+copy+'</p></div><div class="wrap between"><div class="row"><button id="pauseTour">'+(paused?'播放':'暂停')+'</button>'+scenes.map((_,i)=>'<button class="dot '+(step===i?'lit':'')+'" data-go="'+i+'" aria-label="第 '+(i+1)+' 幕"></button>').join('')+'</div><button class="primary" id="nextTour">'+(step===3?'开始复盘':'下一步 →')+'</button></div>'
+  $('#skipTour').onclick=()=>box.close()
+  $('#pauseTour').onclick=()=>{paused=!paused;draw()}
+  all('[data-go]').forEach(b=>b.onclick=()=>{step=+b.dataset.go;draw()})
+  $('#nextTour').onclick=()=>{if(step===3)box.close();else{step++;draw()}}
+  box.classList.toggle('paused',paused)
+  if(!paused)timeout=setTimeout(()=>{if(step===3)box.close();else{step++;draw()}},step===0?3500:3700)
+ }
+ box.onclose=()=>{clearTimeout(timeout);box.innerHTML='';try{localStorage.setItem('echo.tour31','seen')}catch{}}
+ draw();box.showModal()
+}
+</script><script>'use strict'
+const Analyst=(()=>{
+ const J=typeof Journal==='undefined'?require('./journal'):Journal
+ const supported=c=>/^(?:60[0135]|688|00[0123]|30[01])\d{3}$/.test(c)
+ const pct=n=>n==null?'—':(n>0?'+':'')+n.toFixed(2)+'%'
+ function performance(item,o){
+  if(!item||!o)return {group:'未核算',label:'未关联交易',value:'—'}
+  const ops=J.sort(item.ops),a=J.accounting(ops),basis=a.basis[o.uid]
+  let rate=null,gain=o.gain,label=o.side==='观望'?'仅观望，没有成交':a.invalid.includes('价格或数量')?'缺少成交价或数量':'缺少买入成本',cost=null
+  if(gain!=null&&o.unit==='%'){rate=gain;gain=null;label='记录比例'}
+  else if(basis>0){
+   cost=basis
+   label=gain==null?'本次卖出估算':'记录盈亏 ÷ 卖出成本'
+   gain=gain??a.map[o.uid];rate=gain*100/basis
+  }else if(gain!=null)label='仅记录金额'
+  else if((J.enter(o)||o.side==='持有')&&!a.invalid){
+   let qty=0,paid=0,total=0,inside=false
+   label='仍有持仓，尚未清仓'
+   for(const x of ops){
+    if(J.enter(x)){qty+=x.qty;paid+=Math.round(x.price*x.qty*100)+Math.round((x.fee||0)*100)}
+    else if(!J.passive(x)){qty-=x.qty;total+=Math.round(a.map[x.uid]*100)}
+    if(x.uid===o.uid){if(!qty){label='缺少持仓';break}inside=true}
+    if(!qty){
+     if(inside&&paid>0){gain=total/100;cost=paid/100;rate=100*total/paid;label='本轮清仓估算';break}
+     total=0;paid=0
+    }
+   }
+  }
+  const n=rate??gain
+  return {rate,gain,cost,label,value:rate!=null?pct(rate):gain!=null?gain.toFixed(2)+' 元':'—',group:n==null?'未核算':n>0?'盈':n<0?'亏':'持平',missing:a.missing}
+ }
+ const topics=[
+  [/丑闻|违规|立案|造假|处罚|传闻|爆雷|暴雷|澄清|辟谣|调查/,/立案|违规|处罚|澄清|调查|诉讼|问询|风险提示|媒体报道|监管/,'监管或澄清'],
+  [/回购/,/回购/,'回购'],[/减持|增持/,/减持|增持/,'股东变动'],[/订单|签约|合同|中标/,/订单|合同|中标|项目|协议/,'合同或订单'],
+  [/分红|派息/,/权益分派|分红|利润分配/,'分红'],
+  [/三季|第三季度/,/第三季度报告|三季度报告/,'三季报'],[/半年|中报|二季/,/半年度报告/,'半年报'],[/一季/,/第一季度报告/,'一季报'],
+  [/年报|年度报告/,/年年度报告/,'年报'],[/营收|营业|净利|业绩|财报|收入|利润/,/季度报告|年度报告|业绩快报|业绩预告/,'经营数据']
+ ]
+ const raw=o=>[o.info,o.hyp,o.why].filter(Boolean).join('。')
+ const period=p=>p.slice(0,4)+'年'+({'03':'一季度','06':'上半年','09':'前三季度','12':'全年'}[p.slice(5,7)]||p)
+ function compare(o,metrics){
+  // Only compare an explicit historical statement, never a threshold or an expectation.
+  for(const part of (o.info||o.why||'').split(/[。；！？\n]/)){
+   const m=part.trim().match(/^(?:我看到|公告显示|报告显示|据称|群里说)?\s*(\d{4})年(一季度|上半年|前三季度|全年)(营业总收入|归母净利润)同比(增长|下降|上升|下滑)?\s*([+-]?\d+(?:\.\d{1,2})?)\s*[%％]$/)
+   if(!m)continue
+   const field=m[3]==='归母净利润'?'profit':'revenue',rows=metrics.filter(x=>period(x.period)===m[1]+'年'+m[2]&&x[field]!=null)
+   if(rows.length!==1||m[4]&&/^[+-]/.test(m[5]))continue
+   const r=rows[0],v=+m[5]*(/下降|下滑/.test(m[4])?-1:1),digits=m[5].split('.')[1]?.length||0
+   return {match:+r[field].toFixed(digits)===v,text:period(r.period)+m[3]+'同比，你记得 '+pct(v)+'，公开报表为 '+pct(r[field])+'。',r}
+  }
+ }
+ function examine(o,data){
+  const text=raw(o),topic=topics.find(t=>t[0].test(text)),years=text.match(/20\d{2}(?=年)/g)
+  const docs=data.docs.filter(x=>topic&&topic[1].test(x.title)&&(!years||years.some(y=>x.title.includes(y)))).sort((a,b)=>Math.abs(Date.parse(a.date)-Date.parse(o.date))-Math.abs(Date.parse(b.date)-Date.parse(o.date)))
+  const hit=docs[0],num=compare(o,data.metrics)
+  let title='待核实',reason=topic?'检索范围内没有找到“'+topic[2]+'”相关标题。没有查到，不能据此判定消息为假。':'还缺少可比对的具体说法。可以补充公告主题，或年份、报告期和同比指标。'
+  if(hit){
+   const n=Math.round((Date.parse(hit.date)-Date.parse(o.date))/86400000)
+   title=hit.conflict?'日期有分歧':!n?'同日，先后未知':n>0?'这份公告标注日晚于操作':'找到较早的相关公告'
+   reason=hit.conflict?'两处公告日期不同，请核对原文与发布时刻。':!n?'缺少发布时间，无法判断操作时是否已公开。':n>0?'相差 '+n+' 天。它不能证明当时已经看到正式披露，也不能排除有其他消息。':'早 '+(-n)+' 天。仅凭标题无法确认原话、消息来源或你当时是否读过。'
+   if(topic[2]==='监管或澄清')reason+=' 涉及具体指控，需核对事件、主体和调查结论，不能把问询当作定论。'
+  }
+  if(num){title=num.match?'数值与当前报表相符':'数值与当前报表不符';reason=num.text+(num.r.date>o.date?'披露标注日晚于操作。':num.r.date===o.date?'同日先后不明。':'')+'这只能核对数字，无法证实转述来源。'}
+  if(num&&(!num.r.update||num.r.update>o.date)) {title='当前报表仅供对照';reason+=' 版本时间未知或晚于操作，不能作为当时证据。'}
+  if(hit?.conflict)title='日期有分歧，待核实'
+  return {title,reason,hit,num,docs}
+ }
+ function lens(item,o){
+  const text=raw(o),a=J.accounting(item.ops),q=a.before[o.uid],f=J.facts(item,o)
+  let idea='当时的判断依据',body='先把消息写成能核查的一句话。比如谁在何时披露了什么指标，什么结果会让你改观？',note='下次我会记下依据的出处、日期和可能推翻它的事实。'
+  if(/大佬|大神|老师|牛人|跟着|前几次|很准|都准/.test(text)){
+   idea='可能更看重说话的人';body='如果因为对方之前说中过几次，就更相信这次的消息，可能有权威偏差。过去说错了几次也要算进去。把发言人的名字遮掉，剩下哪条证据还能说服你？';note='我会把消息本身和发言人的过往战绩分开，连同说错的记录一起核对。'
+  }else if(/群|截图|转发/.test(text)){
+   idea='多次转发，可能只有一个来源';body='多人转述同一条消息，容易让消息显得更可信。试着沿转发链找到首发时间和完整原文，再看有没有独立证据。';note='下次我会找到消息的原文和首发时间，把重复转发算作同一个来源。'
+   }else if(/听说|朋友|传闻|小道/.test(text)){
+   idea='先把转述和事实分开';body='听到的评价可能省略了比较基准。同一个结果，和去年比、和原先的预期比，结论可能不同。原话能对应到哪条可核实的事实？';note='我会把转述写成一句能核对的事实，再找有日期的独立来源。'
+  }else if(/怕错过|踏空|追高|来不及|抢入|赶紧|错失/.test(text)){
+   idea='紧迫感可能改变了判断';body='价格快速变化时，害怕错过可能会缩短核查时间。若当时看不到分时涨跌，手里的信息还满足原计划吗？';note='我会分别写下紧迫感和新证据，看看原定的条件有没有改变。'
+  }else if(/回本|解套|摊低|不甘心|舍不得|扳回/.test(text)){
+   idea='成本价可能成了参照点';body='希望回本很自然，但买入价只记录了你的经历。假如当时没有持仓，你会怎样评价公司刚披露的信息？';note='我会把回本的愿望和公司实际发生的变化分开记录。'
+  }else if(/等到|等.*披露|确认|披露|超过|低于|计划/.test(text)){
+   idea='检查计划和执行的先后';body='把“预计会发生”和“已经确认”分开。若原计划要求等正式披露，后来数字符合预期，也无法补上当时缺少的证据。';note='下次我会分别记下预计值、实际披露值和首次看到原文的时间。'
+  }else if(o.hyp){body='先给这个预期定一个可以检验的期限，再找一条和它相反的证据。只看最后赚没赚，容易忽略判断过程。'}
+  let action=q?'这次卖出 '+o.qty+' 股，占操作前 '+q+' 股的 '+(100*o.qty/q).toFixed(1)+'%。'+(o.qty<q?'还保留 '+(q-o.qty)+' 股。是按原计划控制风险，还是临时改变了想法？':'当时的退出条件是什么？'):J.enter(o)&&o.price&&o.qty?'这笔'+o.side+'的成交金额为 '+(o.price*o.qty).toFixed(2)+' 元（未计费用）。当时是哪条新证据让你决定行动？':J.passive(o)?'选择'+o.side+'也是一个决定。你原本准备等到什么变化再重新判断？':'成交信息有限，暂时无法还原持仓变化。'
+  if(f.outside)action+=' 成交价超出当日高低价，请先核对代码、日期与复权方式。'
+  let check=''
+  if(o.published&&o.published>=o.date)check=f.evidence+'。请把后来补充的材料与操作时的依据分开。'
+  else if(f.prices.length){
+   const mark=f.prices.find(x=>x.n===5)||f.prices.at(-1)
+   check=mark.date+' 收盘较'+(f.exact?'这笔成交价':'操作日收盘')+'变化 '+pct(mark.pct)+'。'+(q?'这是卖出后的走势，不计入本笔盈亏。':'价格变化无法验证消息真伪。')
+  }
+  return {idea,body,action,check,notes:[note,q?'我会记录这次卖出比例的理由，再和原计划对照。':'我会写下决定行动或等待的具体条件。','我会单独检查后来发生的事实，不用最后的涨跌倒推当时的判断。']}
+ }
+ return {supported,performance,examine,compare,lens,pct,period}
+})()
+if(typeof module!=='undefined')module.exports=Analyst
+</script><script>'use strict'
+const Decision=(()=>{
+ const J=typeof Journal==='undefined'?require('./journal'):Journal
+ const A=typeof Analyst==='undefined'?require('./analyst'):Analyst
+ const timing=(d,day)=>!d?'日期未知':d<day?'操作前':d>day?'操作后':'同日，先后未知'
+ const ageLimit=24*3600*1000
+ function warning(data,day,now=Date.now()){
+  if(!data)return ''
+  const t=Date.parse(data.fetched)
+  if(!Number.isFinite(t)||t>now+60000||now-t>ageLimit)return '缓存超过一天或查询时间异常，请重新核验。'
+  if(!(data.from<=day&&day<=data.to))return '查询区间未覆盖操作日。'
+  if(!data.sourceStatus?.length||data.sourceStatus.some(s=>!s.ok||s.partial))return '部分来源缺失或返回不完整。'
+  return ''
+ }
+ function snapshot(item,o,example,failed=false){
+  const f=J.facts(item,o),data=o.publicData?.code===item.code&&o.publicData.day===o.date?o.publicData:null
+  const r=data?A.examine(o,data):null
+  const sample=example&&item.realTrial&&item.code===example.code&&example.day===o.date&&o.side==='加仓'&&example.at?example:null
+  const hit=r?.hit
+  const conflict=hit?.conflict||!!(sample&&hit&&sample.at!==hit.date)
+  const issue=failed?'本次查询失败，已有资料仅供参考。':conflict?'相关公告日期不一致，请查阅各份原文。':warning(data,o.date)
+  const event=sample?{title:'三季报 · 第 1 页',date:sample.at,url:sample.url,source:'内置摘录',text:sample.report.replace(/，超过原笔记中的.*$/,'。')}:hit
+  const events=[]
+  const add=(date,label,text,url,source)=>events.push({date,label,text,url,source})
+  const market=(item.file||'日线')+' · '+(item.adj||'复权未知')
+  if(f.prior)add(f.prior.date,'操作前 · 最近一根日线','收盘 '+f.prior.close+' 元',item.marketUrl||item.source,market)
+  if(o.published)add(o.published,'材料 · '+timing(o.published,o.date),'用户填写的发布日期，未核实阅读时间。')
+  if(event)add(event.date,'公告标注日 · '+(conflict?'日期有分歧':timing(event.date,o.date)),event.text||event.title,event.url,event.source+' · '+(sample?event.title:'相关标题'))
+  const trade=o.side+(o.qty&&!J.passive(o)?' '+o.qty+' 股':'')+(o.price&&!J.passive(o)?' × '+o.price+' 元':'')
+  if(o.hyp||o.info)add(o.date,'回忆 · 未独立验证',[(o.info?'当时听到或看到：'+o.info:''),(o.hyp?'原先预期：'+o.hyp:'')].filter(Boolean).join('　'))
+  add(o.date,'操作 '+(o.time||'时间未录入'),trade+(o.why?'。'+o.why:''),null,(item.demo?'模拟成交':o.file||'操作记录')+(o.why?' · 理由来自回忆':''))
+  const mark=f.prices.find(p=>p.n===5)||f.prices.at(-1)
+  const unpriced=f.outside||(!f.same&&f.exact)||!['不复权','前复权','后复权'].includes(item.adj)
+  if(mark)add(mark.date,'操作后 · 第 '+mark.n+' 根日线','收盘 '+mark.close+' 元'+(unpriced?'，价格口径待核实':'，较'+(f.exact?'成交价':'操作日收盘')+' '+f.base+' 元变化 '+A.pct(mark.pct)+'（非盈亏）'),item.marketUrl||item.source,market)
+  const day=event?.date||o.published
+  const gap=day?Math.round((Date.parse(day)-Date.parse(o.date))/86400000):null
+  let fact=day?(event?'相关公告标注日':'填写的材料日期')+(gap===0?'与操作同日。':(gap>0?'晚于':'早于')+'操作 '+Math.abs(gap)+' 天。'):trade+'。尚无可对照的公开事件日期。'
+  if(conflict)fact='不同来源给出的日期不一致，暂不判断先后。'
+  let unknown=issue||(gap===0?'缺少精确发布时间，无法确定操作时是否已公开。':gap>0?'这份材料不能证明当时已知，也无法排除更早的其他来源。':day?'公开日期无法证明你当时读过原文。':'缺少带日期的材料，无法验证消息当时是否可得。')
+  if(f.outside)unknown+=' 成交价超出当天高低价，请核对复权方式和成交记录。'
+  if(unpriced&&mark&&!f.outside)unknown+=' 日线或复权口径不完整，未计算涨跌幅。'
+  if(!f.prior||!mark)unknown+=' '+(!f.prior?'缺少此前日线。':'')+(!mark?'后续价格变化暂不可比。':'')
+  if(r?.num&&(!r.num.r.update||r.num.r.update>o.date))unknown+=' 当前报表可能含事后修订。'
+  return {fact,unknown,events:events.sort((a,b)=>a.date.localeCompare(b.date)),relation:issue?'资料待核实':timing(day,o.date),issue}
+ }
+ function priorNote(notes,records,item,o){
+  return notes.filter(n=>n.op&&n.op!==o.uid&&n.text&&records.some(r=>r.uid===n.doc&&
+   !!r.demo===!!item.demo&&(r.uid===item.uid||A.supported(item.code)&&r.code===item.code)&&
+   r.ops.some(v=>v.uid===n.op&&v.date===n.date&&v.date<o.date)))
+   .sort((a,b)=>b.date.localeCompare(a.date)||b.updated-a.updated)[0]
+ }
+ return {snapshot,priorNote,warning,timing}
+})()
+if(typeof module!=='undefined')module.exports=Decision
+</script><script>'use strict'
+const Story=(()=>{
+ function mount(item,o,lens,failed){
+  const sample=realCases.find(x=>x.code===item.code)
+  const view=Decision.snapshot(item,o,sample,failed)
+  const timeline=view.events.map(x=>'<li><small>'+esc(x.date)+' · '+esc(x.label)+'</small><p>'+esc(x.text)+'</p>'+
+   (x.source?'<small>'+(Research.link(x.url,x.source)||esc(x.source))+'</small>':'')+'</li>').join('')
+  const root=$('#story')
+  root.innerHTML='<div class="say">'+fox('listen',74)+'<div><b>记录显示</b><p>'+esc(view.fact)+'</p></div></div>'+
+   '<ol class="timeRail">'+timeline+'</ol>'+
+   '<div class="interpret"><h3>可能的偏差</h3><p>'+esc(!o.why&&!o.info&&!o.hyp?'没有留下判断依据，暂时无法分析行为偏差。':lens.body)+'</p>'+
+   '<h3>仍待确认</h3><p>'+esc(view.unknown)+'</p></div>'
+ }
+ return {mount}
+})()
+</script><script>'use strict'
+const Research=(()=>{
+ const A=Analyst
+ const virtual=item=>item.simulation||item.foxDemo||/^SIM/i.test(item.code)||/虚构|虚拟|模拟标的/.test(item.title)
+ async function query(type,code,day){
+  if(location.protocol==='file:')throw Error('请通过本机服务打开小k笔记。')
+  if(!A.supported(code)||!day)throw Error('请确认沪深 A 股六位代码和交易日期。')
+  const res=await fetch('/api/'+type,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({code,day}),signal:AbortSignal.timeout(29000)}).catch(()=>null)
+  if(!res)throw Error('连接超时，原始记录已保留。')
+  const d=await res.json()
+  if(!res.ok)throw Error(d.error==='NO_MATCH'?'未匹配到公开数据，请核对代码和交易日期。':'公开接口暂不可用，请稍后重试。')
+  return d
+ }
+ const link=(url,label)=>/^https:\/\/(?:static\.cninfo\.com\.cn|datacenter-web\.eastmoney\.com|data\.eastmoney\.com|web\.ifzq\.gtimg\.cn)\//.test(url)?'<a href="'+esc(url)+'" rel="noreferrer" target="_blank">'+esc(label)+' ↗</a>':''
+ function render(data,o){
+  const r=A.examine(o,data),doc=x=>'<p class="doc"><small>'+esc(x.date)+' · '+(x.date<o.date?'操作前':x.date>o.date?'操作后':'同日')+' · '+esc(x.source)+'</small>'+link(x.url,x.title)+(x.alternative?' '+link(x.alternative,'东方财富'+(x.conflict?' · 日期 '+x.conflict:'')):'')+'</p>'
+  const ordered=[...new Set([...r.docs,...data.docs])]
+  const warning=Decision.warning(data,o.date)
+  return '<div class="rFacts">'+(warning?'<p class="caution">待核实 · '+esc(warning)+'</p>':'')+'<small>'+esc(data.name)+' · '+esc(data.code)+'　'+esc(data.from)+' 至 '+esc(data.to)+'</small><h3>'+esc(warning?"仅供对照":r.title)+'</h3><p>'+esc(r.reason)+'</p>'+
+   (r.hit?doc(r.hit):'')+(r.hit?.url==='https://static.cninfo.com.cn/finalpage/2024-10-26/1221523519.PDF'&&data.code==='600519'?'<p>示例人工核对 · 原文第 1 页<br>第三季度营业收入同比 +15.29%，前三季度营业收入同比 +16.95%。这两项不能与下方的累计营业总收入混用。</p>':'')+
+   (data.metrics.length?'<details '+(r.num?'open':'')+'><summary>财报指标 · 年初至期末同比</summary>'+data.metrics.map(m=>'<p><strong>'+esc(A.period(m.period))+'</strong>　'+link(m.url,'东方财富数据')+'<br>营业总收入 '+A.pct(m.revenue)+'　归母净利润 '+A.pct(m.profit)+'<small>标注 '+esc(m.date)+' · 数据更新 '+esc(m.update||'未知')+(m.update>o.date?'，可能含事后修订':'')+'</small></p>').join('')+'<small>仅自动比对信息来源中明确写出的年份、累计期间、指标和同比百分比。预测、门槛与单季数据请对照原文。</small></details>':'')+
+   '<details><summary>公告与检索范围 · '+ordered.length+' 份</summary><small>查询于 '+esc(new Date(data.fetched).toLocaleString('zh-CN'))+'。公告按标注日分组，标题相关不等于内容已证实。</small>'+ordered.map(doc).join('')+'</details>'+
+   '<small>'+data.sourceStatus.map(x=>esc(x.source)+(x.ok?x.partial?' · 部分返回':' ✓':' · 不可用')).join('　')+'</small><div id="reasonAI" aria-live="polite"></div></div>'
+ }
+ function mount(item,o,persist,ask,refresh){
+  const el=$('#research')
+  if(virtual(item)){el.innerHTML='<small>虚拟标的无法核验真实公告。</small>';return}
+  if(location.protocol==='file:'){
+   el.innerHTML='<small>单文件版可查看导入记录，联网核验需使用在线版或本机服务。</small>'
+   return
+  }
+  let code=A.supported(item.code)?item.code:''
+  const cached=o.publicData?.day===o.date&&o.publicData.code===code?o.publicData:null
+  el.innerHTML='<div class="wrap between"><b>公开资料核验</b><div class="row">'+(code?'<span>'+code+'</span>':'<input aria-label="沪深股票代码" id="checkCode" maxlength="6" placeholder="沪深代码">')+'<button class="light tiny" id="checkPublic">'+(cached?'重新查询':'联网核验')+'</button></div></div><small>'+(typeof WebReview!=='undefined'?'向本站提交证券代码和操作日期，按日期范围查询巨潮资讯和东方财富。':'向巨潮资讯和东方财富查询公告与财报，仅用证券代码和日期范围。')+'</small><p role="status" id="networkStatus"></p><div id="publicResult">'+(cached?render(cached,o):'')+'</div>'
+  if(cached&&!Decision.warning(cached,o.date)&&o.publicComment?.basis===JSON.stringify(Journal.cards(item,o)))$('#reasonAI').textContent=o.publicComment.text
+  $('#checkPublic').onclick=async e=>{
+   const btn=e.currentTarget,c=code||$('#checkCode').value.trim(),status=$('#networkStatus'),result=$('#publicResult')
+   if(!A.supported(c))return status.textContent='请填写六位沪深 A 股代码。'
+   if(!code&&!confirm('用 '+c+' 查询公开资料？'))return
+   btn.disabled=true;status.textContent='正在查询公告和财报…'
+   try{
+    const d=await query('evidence',c,o.date)
+    if(!el.isConnected)return
+    if(!code&&!confirm('查到 '+d.name+'（'+c+'），确认与记录为同一证券？')){status.textContent='已取消关联。';return}
+    item.code=c;o.publicData=d;delete o.publicComment;persist(item)
+    if(!code){$('#checkCode').replaceWith(document.createTextNode(c));code=c}
+    btn.textContent='重新查询';status.textContent='';result.innerHTML=render(d,o);refresh(false)
+    if(Decision.warning(d,o.date))return
+    const r=A.examine(o,d),slot=$('#reasonAI')
+    if(o.info||o.hyp||o.why){
+     slot.textContent='小k正在本机比对你的判断…'
+     const cards=Journal.cards(item,o),basis=JSON.stringify(cards)
+     try{
+      const res=await ask({phase:'audit',...cards,context:r.title+'。'+r.reason+(r.hit?' 相关标题 '+r.hit.title:'')})
+      let {focus,reflection}=res.questions
+      const cues=[o.why,o.info,o.hyp].join(' ')
+      if(r.num)focus='统计口径'
+      else if(/群里|群聊|炒股群|大佬|朋友|转发|听说|小道/.test(cues))focus='来源独立性'
+      else if(r.hit&&r.hit.date>=o.date)focus='执行时点'
+      if(/未记录|未补充|信息缺失|未提供|缺少信息|信息不透明/.test(reflection))reflection=''
+      const notes={
+       '执行时点':r.hit&&r.hit.date>o.date&&!r.hit.conflict?'如果你原本想等正式披露，这份公告无法证明当时已满足条件。即便后来预期兑现，也要单独检查执行过程。':'把最早看到消息、阅读原文和成交的时间分别记下来，才看得出原定条件是否先于行动。',
+       '来源独立性':/大佬|跟着|老师|朋友|听说|群|转发/.test(cues)?'如果所有报道都引用了同一条消息，实质上仍只有一个来源。可以再找一份独立披露，核对事件、涉及对象和日期是否一致。':'多篇报道可能引用同一份公告。可以沿引用找到原始出处，再核实有没有独立证据。',
+       '统计口径':r.num?'即使复述的百分比准确，也要确认你当时比较的是同一期间、同一指标和当时可得的版本。':'先核对报告期，再区分累计与单季、实际值与预期值。相似的数字可能回答了不同的问题。',
+       '结果偏差':'把后来发生的事先遮住，只凭操作前能找到的材料再做一次判断。答案若变了，值得看是哪条事后信息影响了回忆。'
+      }
+      const text=notes[focus]?focus+' · '+notes[focus]+(reflection?' '+reflection:''):reflection
+      if(slot.isConnected&&text){slot.textContent='小k分析 · '+text;o.publicComment={basis,text:slot.textContent};persist(item)}
+      else slot.textContent='已按公开数据核对，未生成额外追问。'
+     }catch{slot.textContent='已按公开数据核对，本机 AI 解读暂不可用。'}
+    }
+   }catch(err){if(!el.isConnected)return;refresh(true);result.innerHTML='';status.textContent=err.message+' 本次核验未完成。'}
+   finally{btn.disabled=false}
+  }
+ }
+ return {query,mount,virtual,link,render}
+})()
+</script><script>'use strict'
+const Notebook=(()=>{
+ const key='echo.notes3'
+ let notes=[]
+ const tagFor=text=>/公告|出处|原文|日期|来源|转发|截图|时间/.test(text)?'信息核实':/担心|害怕|心情|焦虑|情绪|冲动/.test(text)?'情绪管理':/计划|执行|条件/.test(text)?'交易纪律':'投资逻辑'
+ function commit(next){
+  try{localStorage.setItem(key,JSON.stringify(next));notes=next;return true}
+  catch{toast('浏览器存储不可用，请复制笔记后重试。');return false}
+ }
+ function init(){
+  try{
+   const stored=localStorage.getItem(key)
+   if(stored!==null){notes=JSON.parse(stored);return}
+   const old=JSON.parse(localStorage.getItem('echo.v2'))?.lessons||[]
+   const migrated=Desk.oldNotes()
+   for(const text of old)if(!migrated.some(x=>x.text===text))migrated.push({text,title:'往期笔记'})
+   commit(migrated.map(x=>({...x,id:crypto.randomUUID(),tag:tagFor(x.text),updated:Date.now()})))
+  }catch{toast('笔记读取失败，旧数据仍保存在原位置。')}
+ }
+ function forOp(uid){return notes.find(n=>n.op===uid)}
+ function write(item,o,text,tag){
+  const old=forOp(o.uid)
+  const note={id:old?.id||crypto.randomUUID(),doc:item.uid,op:o.uid,title:item.title,side:o.side,date:o.date,tag:tag||tagFor(text),text,updated:Date.now()}
+  return commit([note,...notes.filter(n=>n.id!==note.id)])
+ }
+ function editor(note){
+  const n=note
+  popup('编辑复盘笔记','<div class="gap"><label>标题<input id="noteName" maxlength="60" value="'+esc(n.title)+'" placeholder="给自己留一句话"></label><label>复盘笔记<textarea id="noteText" rows="6" maxlength="1200">'+esc(n.text)+'</textarea></label><button id="noteSave" class="primary">保存复盘笔记</button></div>')
+  $('#noteSave').onclick=()=>{
+   const text=$('#noteText').value.trim()
+   if(!text)return toast('先写点内容吧。')
+   if(commit([{...n,id:n.id||crypto.randomUUID(),text,title:$('#noteName').value.trim()||'随手记',updated:Date.now()},...notes.filter(y=>y.id!==n.id)])){dlg.close();wall()}
+  }
+ }
+ function wall(){
+  let tag=''
+  main.innerHTML='<div class="top wrap between"><div><h1>复盘笔记</h1><p>把每次决定里，值得记住的那一点留下来。</p></div></div><div class="wrap between mb"><div id="tags" class="wrap"></div><input type="search" id="search" aria-label="搜索笔记" placeholder="搜索股票、日期或内容"></div><div id="wall"></div>'
+  function draw(){
+   const q=$('#search').value.trim().toLowerCase()
+   const values=new Map(notes.map(n=>[n,Desk.outcome(n)]))
+   const hasPending=[...values.values()].some(p=>p.group==='未核算')
+   $('#tags').innerHTML=['','盈','亏','持平',...(hasPending?['未核算']:[])].map(t=>'<button data-tag="'+esc(t)+'" class="'+(tag===t?'light':'outline')+' tiny">'+esc(t==='未核算'?'盈亏待确认':t||'全部')+'</button>').join('')
+   all('[data-tag]').forEach(b=>b.onclick=()=>{tag=b.dataset.tag;draw()})
+   const found=notes.filter(n=>(!tag||values.get(n).group===tag)&&[n.title,n.text,n.side,n.date,n.tag,new Date(n.updated).toLocaleDateString('sv-SE')].join(' ').toLowerCase().includes(q))
+   $('#wall').innerHTML=found.length?found.map(n=>{
+    const p=values.get(n),id=esc(n.id)
+    return '<article class="paper" data-detail="'+id+'"><h2>'+esc(n.title)+(n.side?' · '+esc(n.side):'')+'</h2><small>'+esc(n.date||new Date(n.updated).toLocaleDateString('sv-SE'))+'</small><div class="returnLine"><strong class="'+(p.group==='盈'?'up':p.group==='亏'?'down':'')+'">'+esc(p.value)+'</strong><small>'+esc(p.label)+'</small></div><p>'+esc(n.text)+'</p><div class="wrap between"><button class="link" data-view="'+id+'">'+(Desk.exists(n.doc,n.op)?'回看交易与对话 →':'展开笔记 →')+'</button><div class="wrap"><button data-edit="'+id+'">编辑</button><button data-remove-note="'+id+'">删除</button></div></div></article>'
+   }).join(''):'<section class="empty card">'+fox('listen',100)+'<p>'+(notes.length?'没找到这篇笔记，换个关键词试试。':'这里还没有笔记。我们可以从一笔印象最深的交易聊起。')+'</p><button id="returnHome" class="light">回到我的复盘</button></section>'
+   if($('#returnHome'))$('#returnHome').onclick=()=>nav(3)
+   const lookup=id=>notes.find(n=>n.id===id)
+   all('[data-edit]').forEach(b=>b.onclick=()=>editor(lookup(b.dataset.edit)))
+   all('[data-detail]').forEach(card=>card.onclick=e=>{if(!e.target.closest('[data-edit],[data-remove-note]'))Desk.detail(lookup(card.dataset.detail))})
+   all('[data-remove-note]').forEach(b=>b.onclick=()=>{
+    popup('删除这篇复盘笔记？','<p>交易和对话都会保留。</p><button class="outline mt" id="removeNote">确认删除</button>')
+    $('#removeNote').onclick=()=>{if(commit(notes.filter(n=>n.id!==b.dataset.removeNote))){dlg.close();wall()}}
+   })
+  }
+  $('#search').oninput=draw;draw()
+ }
+ return {init,wall,forOp,write,earlier:(records,item,o)=>Decision.priorNote(notes,records,item,o),count:()=>notes.length,tagFor}
+})()
+</script><script>const realCases=[],tradeCases=[];</script><script>'use strict'
+const Desk=(()=>{
+const J=Journal,uid=()=>crypto.randomUUID(),formats='.xlsx,.csv,.txt,.tsv,.json',images='.png,.jpg,.jpeg,.webp'
+const template={bars:'日期,开盘,最高,最低,收盘,成交量(手)\n2024-06-03,10,10.4,9.9,10.2,12000\n2024-06-04,10.2,10.3,9.8,10,14100\n2024-06-05,10,10.1,9.6,9.8,12500\n2024-06-06,9.8,10.2,9.7,10.1,18400\n2024-06-07,10.1,10.5,10,10.4,16900',
+ ops:'日期,成交时间,操作,成交价,股数,费用,盈亏,当时信息,假设,操作理由,后续变化\n2024-06-04,10:20,买入,10,200,5,,看到新品发布,新品能带动订单增长,想验证需求变化,还没有看到订单数据\n2024-06-05,11:00,加仓,9.8,100,5,,群内转发门店排队图片,需求增加,价格回落,图片日期未核实\n2024-06-07,14:30,卖出,10.4,300,5,125,,,,订单数据仍待核实'}
+let records=[],storage,h,currentOp,picture=false,offset=0,dirty=false,masked=false,draftPoint=null
+function access(method,value){
+ return new Promise((resolve,reject)=>{
+  if(!storage)return reject(Error('本地存储不可用'))
+  const t=storage.transaction('journals',method==='getAll'?'readonly':'readwrite')
+  const r=t.objectStore('journals')[method](value)
+  t.oncomplete=()=>resolve(r.result)
+  t.onabort=()=>reject(Error('本机存储不足或不可用'))
+ })
+}
+async function init(){
+ try{
+  storage=await new Promise((resolve,reject)=>{
+   const r=indexedDB.open('echo.personal',1)
+   r.onupgradeneeded=()=>r.result.createObjectStore('journals',{keyPath:'uid'})
+   r.onsuccess=()=>resolve(r.result);r.onerror=reject
+  })
+  records=await access('getAll')
+ }catch{storage=null}
+}
+async function persist(item){
+ item.updated=Date.now()
+ if(!records.includes(item))records.unshift(item)
+ try{await access('put',item)}catch{item.temporary=true;toast('暂存于当前页面，刷新会丢失，请导出复盘。')}
+}
+async function reset(){if(storage)await access('clear')}
+function download(name,content){
+ const a=document.createElement('a')
+ a.href=URL.createObjectURL(new Blob(['\uFEFF'+content],{type:'text/plain;charset=utf-8'}))
+ a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500)
+}
+function bindTemplates(){all('[data-tpl]').forEach(b=>b.onclick=()=>download(b.dataset.tpl==='bars'?'日线模板.csv':'操作模板.csv',template[b.dataset.tpl]))}
+const examples='<button class="link" data-tpl="bars">日线模板 ↓</button>　<button class="link" data-tpl="ops">操作模板 ↓</button>'
+const zone=type=>'<div class="drop" data-kind="'+type+'"><svg width="42" height="42" viewBox="0 0 42 42" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 26v6q0 4 4 4h22q4 0 4-4v-6M21 27V6m-9 9 9-9 9 9"/></svg><h2>'+({new:'导入你的 K 线',deals:'导入单只股票的交割单',ops:'导入操作记录',bars:'补充日线数据',image:'补充 K 线截图'})[type]+'</h2><p>'+(type==='image'?'PNG、JPG、WebP':['ops','deals'].includes(type)?'含日期与操作方向的 XLSX、CSV 或 TXT':type==='bars'?'含日期和开高低收的 XLSX、CSV 或 TXT':'日线表格 XLSX、CSV、TXT　或　截图 PNG、JPG')+'</p><button class="primary choose">选择文件</button>'+(type!=='image'?'<button class="outline paste">粘贴表格</button>':'')+'<input type="file" hidden accept="'+(type==='new'?formats+','+images:type==='image'?images:formats)+'"><small>也可拖入文件'+(['image','new'].includes(type)?'，或按 Ctrl + V 粘贴截图':'')+' · 最大 10 MB</small></div>'
+function bindZone(){
+ const z=main.querySelector('.drop')
+ const box=dlg.open?dlg.querySelector('.drop'):z
+ if(!box)return
+ const input=box.querySelector('input')
+ box.querySelector('.choose').onclick=()=>input.click()
+ input.onchange=()=>{if(input.files[0])load(input.files[0],box.dataset.kind);input.value=''}
+ box.ondragover=e=>{e.preventDefault();box.classList.add('drag')}
+ box.ondragleave=()=>box.classList.remove('drag')
+ box.ondrop=e=>{e.preventDefault();box.classList.remove('drag');if(e.dataTransfer.files.length===1)load(e.dataTransfer.files[0],box.dataset.kind);else toast('一次请选择一个文件')}
+ const paste=box.querySelector('.paste')
+ if(paste)paste.onclick=()=>{
+  const type=box.dataset.kind
+  popup('粘贴表格','<p class="mb">从表格中连同首行列名一起复制。</p><textarea rows="8" id="pasted" placeholder="'+(['ops','deals'].includes(type)?'日期,操作,成交价,股数,盈亏':'日期,开盘,最高,最低,收盘')+'"></textarea><button id="readPaste" class="primary full mt">预览数据</button>')
+  $('#pasted').focus();$('#readPaste').onclick=()=>load(new File([$('#pasted').value],'粘贴记录.csv'),type)
+ }
+ bindTemplates()
+}
+function imports(type='new'){
+ popup(type==='new'?'新建复盘':['ops','deals'].includes(type)?'批量录入':'补充材料',zone(type)+'<div class="center mt">'+examples+'</div>');bindZone()
+}
+function mayLeave(){return !dirty||tab!==3||!$('#jForm')||confirm('有内容尚未保存，确定放弃这些修改吗？')}
+document.addEventListener('click',e=>{
+ if(!e.target.closest('[data-profit]')&&e.target.closest('nav button,#jBack,#newOp,[data-op],#confirmImport')&&!mayLeave()){
+  e.preventDefault();e.stopImmediatePropagation()
+ }
+},true)
+window.addEventListener('beforeunload',e=>{if(dirty&&tab===3&&$('#jForm')){e.preventDefault();e.returnValue=true}})
+document.addEventListener('paste',e=>{
+ if($('#tour').open||tab!==3&&!dlg.open)return
+ const box=(dlg.open?dlg:main).querySelector('.drop')
+ if(dlg.open&&!box)return
+ const file=e.clipboardData.files[0]
+ if(file?.type.startsWith('image/')){
+  e.preventDefault()
+  load(file,box?.dataset.kind||(h&&!h.image?'image':'new'))
+ }
+})
+const opts=(arr,v)=>arr.map(x=>'<option '+(x===v?'selected':'')+'>'+esc(x)+'</option>').join('')
+async function load(file,type){
+ const target=h
+ try{
+  const d=await Sheet.read(file,type==='deals'?'ops':type),ops=['ops','deals'].includes(type),fresh=['new','deals'].includes(type)
+  if(!fresh&&target!==h)return
+  if(!fresh&&d.code&&h.code&&J.symbol(d.code)!==J.symbol(h.code))throw Error('证券代码与当前复盘不一致。')
+  if(ops){
+   d.rows.forEach(o=>J.validate(o,fresh?null:h))
+   if((fresh?0:h.ops.length)+d.rows.length>500)throw Error('同一复盘最多 500 条操作。')
+  }
+  if(type==='bars')h.ops.forEach(o=>J.validate(o,{bars:d.rows}))
+  const key=o=>[o.date,o.time,o.side,o.price,o.qty].join('|')
+  const keys=new Set(ops&&!fresh?h.ops.map(key):[])
+  const dup=ops&&d.rows.some(o=>{if(keys.has(key(o)))return true;keys.add(key(o));return false})
+  const item=d.image?'<img class="thumb" alt="待导入的截图" src="'+d.image+'"><p>截图保留原图，点选位置后手填日期、成交价。补充日线表后可计算涨跌幅。</p>':
+   '<h3>'+d.rows.length+(ops?' 笔操作':' 根日线')+'　'+d.rows[0].date+' 至 '+d.rows.at(-1).date+'</h3><div class="quote tiny">'+(ops?'日期　·　方向　·　价格　·　数量　·　盈亏':'日期　·　开　·　高　·　低　·　收')+d.rows.slice(0,4).map(x=>'<p>'+[x.date,...(ops?[x.side,x.price,x.qty,x.gain==null?'—':x.gain+x.unit]:[x.open,x.high,x.low,x.close])].map(y=>esc(y??'—')).join('　')+'</p>').join('')+'</div>'
+  popup('确认导入',item+'<div class="gap mt">'+(fresh?'<label>标的名称或别名<input id="jTitle" maxlength="42" value="'+esc((d.name||d.code||file.name.replace(/\.[^.]+$/,'')).slice(0,42))+'"></label><label>证券代码（联网查询用）<input id="stockCode" maxlength="18" placeholder="选填，沪深 A 股六位代码" value="'+esc(d.code)+'" '+(d.code?'readonly':'')+'></label>':'<p>添加至「'+esc(h.title)+'」 · 请确认标的一致</p>')+
+   (!ops&&!d.image?'<label>日线价格口径<select id="adj">'+opts(['未知','不复权','前复权','后复权'])+'</select></label><small>复权方式会影响成交价对比。使用不复权日线可直接对照历史成交。</small>':'')+
+   (ops?'<p>按日期和时间追加，同日缺时间时按录入顺序。相同价格、数量的多笔成交请逐条核对。</p>':'')+
+   (dup?'<label class="warm"><input type="checkbox" id="dup"> 含可能重复的成交，确认仍全部追加</label>':'')+'<button class="primary full" id="confirmImport">确认导入</button></div>')
+  $('#confirmImport').onclick=async e=>{
+   if($('#dup')&&!$('#dup').checked)return toast('请先核对疑似重复成交。')
+   if(fresh&&!$('#jTitle').value.trim())return toast('请填写标的或别名')
+   e.currentTarget.disabled=true
+   if(fresh)h={uid:uid(),title:$('#jTitle').value.trim(),ops:[],bars:[],image:'',code:J.symbol($('#stockCode').value),simulation:/虚构|虚拟|模拟日线|SIM-/i.test([file.name,d.name,d.code].join(' '))}
+   if(!h.code&&d.code)h.code=d.code
+   if(ops)h.ops=J.sort([...h.ops,...d.rows.map(x=>({...x,uid:uid(),file:file.name}))])
+   else if(d.image){h.image=d.image;h.imgFile=file.name}
+   else Object.assign(h,{bars:d.rows,volUnit:d.volUnit,adj:$('#adj').value,file:file.name})
+   picture=!!d.image||!!h.image&&!h.bars.length
+   dlg.close();navTo(h,ops?h.ops[0]:fresh?null:currentOp)
+   await persist(h)
+  }
+ }catch(e){toast(e.message||'无法读取文件，请对照模板检查。')}
+}
+function navTo(item,o){
+ dirty=false
+ tab=3;ticket++;all('nav button').forEach(x=>x.classList.toggle('on',x.dataset.nav==='3'))
+ h=item;masked=false;offset=Math.max(0,h.bars.length-60);show(o)
+ window.scrollTo(0,0)
+}
+function personalList(){
+ return records.slice().sort((a,b)=>b.updated-a.updated).map(item=>'<div class="wrap between hist"><button class="jopen" data-open="'+item.uid+'"><strong>'+esc(item.title)+'</strong> '+(item.demo?badge('模拟操作'):badge(item.bars.length?item.bars.length+' 根日线':item.image?'截图':'交割单','blue'))+'<p>'+item.ops.length+' 笔操作　·　'+(item.ops.at(-1)?.date||'待记录')+(item.temporary?'　未持久保存':'')+'</p></button><div class="row"><button class="link" data-open="'+item.uid+'">继续复盘 →</button><button class="sub" data-remove="'+item.uid+'">删除</button></div></div>').join('')
+}
+
+function preview(c,short=false){
+ const bars=c.bars.filter(b=>b.date<c.day).slice(short?-15:-34)
+ return chart(bars,c.ops.filter(o=>o.date<c.day),'',true)
+}
+async function realExample(c){
+ let item=records.find(x=>x.realTrial&&x.code===c.code)
+ if(!item){
+  item={uid:uid(),title:c.name+(c.practice?' · 模拟交割单':' · 真实行情体验'),realTrial:true,demo:true,code:c.code,ops:c.ops.map(o=>({...o,uid:uid()})),bars:c.bars,adj:'不复权',file:'腾讯行情 · 历史快照',source:c.source,url:c.url,secondary:c.secondary,volUnit:'手'}
+  await persist(item)
+ }
+ picture=false;navTo(item,item.ops.find(x=>x.date===c.day&&x.side==='加仓')||item.ops[0]);focusEdit()
+}
+function emptyMarket(panel,d){
+ if(Research.virtual(h)||location.protocol==='file:'){
+  panel.innerHTML='<h2>补充行情</h2><button id="attachBars" class="link">导入日线</button>'
+  $('#attachBars').onclick=()=>imports('bars')
+  return
+ }
+ const code=Analyst.supported(h.code)?h.code:''
+ panel.innerHTML='<div class="wrap between"><h2>日 K 线</h2><button id="attachBars" class="link">导入日线</button></div><p class="mt">已导入成交，可补充这一段的行情。</p><div class="wrap mt">'+(code?'<b>'+code+'</b>':'<input id="quoteCode" placeholder="沪深六位股票代码" maxlength="6" aria-label="沪深股票代码">')+'<button class="light" id="prices">联网加载日线</button></div><small>'+(typeof WebReview!=='undefined'?'向本站提交证券代码和操作日期，查询腾讯不复权日线。':'按代码和日期范围查询腾讯不复权日线。')+'不会上传交割单。</small><p id="marketMsg" role="status"></p>'
+ $('#attachBars').onclick=()=>imports('bars')
+ $('#prices').onclick=async e=>{
+  const item=h,b=e.currentTarget,msg=$('#marketMsg'),c=code||$('#quoteCode').value.trim()
+  b.disabled=true;msg.textContent='正在加载行情…'
+  try{
+   const r=await Research.query('candles',c,d)
+   if(!b.isConnected)return
+   if(item.ops.some(x=>!r.bars.some(y=>y.date===x.date)))throw Error('日线没有覆盖全部操作日期，请导入完整日线或检查停牌、日期与代码。')
+   msg.textContent=''
+   if(!confirm('查到 '+(r.name||c)+'（'+c+'）共 '+r.bars.length+' 根日线，确认与本次交易一致？'))return
+   Object.assign(item,{code:c,bars:r.bars,file:'腾讯行情 · '+r.fetched.slice(0,10),marketUrl:r.url,volUnit:'手',adj:'不复权'})
+   picture=false;paint(true);persist(item)
+  }catch(err){msg.textContent=err.message}
+  finally{b.disabled=false}
+ }
+}
+function linked(n){
+ const item=records.find(x=>x.uid===n.doc)
+ return {item,o:item?.ops.find(x=>x.uid===n.op)}
+}
+function outcome(n){
+ const {item,o}=linked(n)
+ return Analyst.performance(item,o)
+}
+function detail(n){
+ const {item,o}=linked(n),p=outcome(n)
+ let html='<div class="noteDetail gap"><p class="noteFull">'+esc(n.text)+'</p>'
+ if(item&&o){
+  const i=item.bars.findIndex(x=>x.date===o.date),start=Math.max(0,Math.min(i-30,item.bars.length-60))
+  const turns=o.turns||keys.map((k,i)=>({question:names[i],answer:o[k]})).filter(x=>x.answer)
+  html+='<div><b>'+esc(p.label)+'　'+esc(p.value)+'</b>'+(p.cost?'<small>盈亏 '+money(p.gain)+' ÷ 成本 '+money(p.cost)+'。'+(p.label.includes('本轮')?'本轮从建仓到清仓，按全部买入成本计算。':'按移动平均成本分摊。')+(p.missing?'缺失费用按零。':'')+'</small>':'')+'</div>'+
+   '<h3>日 K 线 · '+esc(o.date)+'</h3>'+(item.bars.length?chart(item.bars.slice(start,start+60),item.ops,o.date):item.image?'<img class="thumb" src="'+esc(item.image)+'" alt="交易截图">':'<p>这份记录还没有日线，可回到交易补充。</p>')+
+   '<h3>操作记录</h3><div class="scroll"><table><thead><tr><th>时间</th><th>方向</th><th>成交价</th><th>数量</th><th>费用</th></tr></thead><tbody>'+item.ops.map(x=>'<tr class="'+(x===o?'focus':'')+'">'+[x.date+' '+(x.time||''),x.side,x.price,x.qty,x.fee].map(v=>'<td>'+esc(v??'—')+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'+
+   '<h3>复盘对话</h3>'+(turns.map(t=>'<div><small>小k　'+esc(t.question)+'</small><p class="myReply">'+esc(t.answer||'已跳过')+'</p></div>').join('')||'<p>这笔交易没有保存对话。</p>')+
+   (o.publicData?.day===o.date&&o.publicData.code===item.code?'<h3>公开资料核验</h3>'+Research.render(o.publicData,o)+(o.publicComment?.basis===snapshotKey(item,o)?'<p>'+esc(o.publicComment.text)+'</p>':''):'')+
+   '<button class="light" id="toOp">回到这笔交易 →</button>'
+ }else html+='<small>未关联可回看的交易。</small>'
+ popup(esc(n.title),html+'</div>')
+ dlg.scrollTop=0
+ if($('#toOp'))$('#toOp').onclick=()=>{dlg.close();reopen(n.doc,n.op)}
+}
+
+function home(){
+ dirty=false;h=null;currentOp=null
+ main.innerHTML='<div class="welcome"><div><h1>今天，想聊哪笔交易？</h1><p>我是小k，你的投资好朋友~</p></div><button id="meet" aria-label="重看入场引导">'+fox('wave',128)+'</button></div>'+
+ '<div class="grid landing"><section class="card">'+zone('new')+'<button class="light full mt" id="deals">直接导入交割单</button><div class="wrap between mt tiny"><span>每次导入一只股票，读取首个工作表</span><div>'+examples+'</div></div></section>'+
+ '<section class="card example"><div class="row between"><h2>跟小k试一笔</h2>'+badge('真实行情 · 模拟成交','warm')+'</div><select id="caseChoice" aria-label="选择历史行情示例"></select><p id="caseQuestion"></p><div id="mini"></div><div class="steps"><span>① 核对成交</span><span>② 回忆判断</span><span>③ 保存笔记</span></div><button class="light full" id="realTrial">开始体验 →</button></section></div>'+
+ '<section class="card mt"><div class="row between"><h2>近期复盘</h2>'+badge(storage?'共 '+records.length+' 份':'仅当前页面有效',storage?'':'warm')+'</div>'+(personalList()||'<p class="mt">第一次来？导入一份日线表，或者从上面的真实行情示例开始。</p>')+'</section>'
+ $('#deals').onclick=()=>imports('deals')
+ $('#meet').onclick=tutorial
+ bindZone()
+ all('[data-open]').forEach(b=>b.onclick=()=>{const item=records.find(x=>x.uid===b.dataset.open);picture=!!item.image&&!item.bars.length;navTo(item,item.ops.find(x=>x.uid===item.last)||item.ops[0])})
+ all('[data-remove]').forEach(b=>b.onclick=()=>{
+  popup('删除这份复盘？','<p>日线、截图和操作将从本浏览器移除。已保存的复盘笔记会保留。</p><button id="remove" class="outline mt">确认删除</button>')
+  $('#remove').onclick=async()=>{try{if(storage)await access('delete',b.dataset.remove);records=records.filter(x=>x.uid!==b.dataset.remove);dlg.close();home()}catch{toast('无法删除，请稍后重试')}}
+ })
+ const chooser=$('#caseChoice'),trial=new URLSearchParams(location.search).get('test')
+ const practice=typeof tradeCases!=='undefined'&&(trial==='1'||tradeCases.some(c=>c.code===trial))
+ const choices=practice?tradeCases:realCases
+ if(!choices.length){
+  $('.example').innerHTML='<h2>导入一笔交易，和小k聊聊</h2><p>本地示例行情尚未准备好，或校验未通过。仍可导入自己的日线和脱敏交割单。</p><p>如需加载教学案例，按 README 运行 npm run samples 后重启服务。</p><a href="https://xiaok-notes.vercel.app/" target="_blank" rel="noopener noreferrer">在线体验教学案例 ↗</a>'
+  return
+ }
+ chooser.innerHTML=choices.map(c=>'<option value="'+c.code+'">'+esc(c.name)+'</option>').join('')
+ if(practice){
+  $('.example h2').textContent='模拟交割单'
+  if(trial!=='1')chooser.value=trial
+  $('.steps').textContent='每组 5 笔 · 模拟费用每笔 5 元'
+ }
+ function refresh(){
+  const c=choices[chooser.selectedIndex]
+  $('#mini').innerHTML=preview(c)
+  $('#caseQuestion').textContent=c.question
+  $('#realTrial').textContent='复盘 '+c.day.slice(5).replace('-',' 月 ')+' 日的加仓 →'
+  $('#realTrial').onclick=()=>realExample(c)
+ }
+ chooser.onchange=refresh;refresh()
+}
+function exists(doc,op){return records.some(i=>i.uid===doc&&i.ops.some(o=>o.uid===op))}
+function reopen(doc,op){
+ const item=records.find(x=>x.uid===doc)
+ if(!item)return
+ picture=!!item.image&&!item.bars.length;navTo(item,item.ops.find(x=>x.uid===op));focusEdit()
+}
+function oldNotes(){
+ return records.flatMap(item=>item.ops.filter(o=>o.lesson).map(o=>({title:item.title,op:o.uid,doc:item.uid,date:o.date,side:o.side,text:o.lesson})))
+}
+function focusEdit(){
+ const target=$('#jForm')
+ target.focus({preventScroll:true})
+ target.scrollIntoView({block:'start'})
+}
+const money=n=>n==null?'—':(n>0?'+':'')+amount(n)+' 元'
+const pct=n=>(n>0?'+':'')+n.toFixed(2)+'%'
+function chart(bars,ops,date,mini=false){
+ if(!bars.length)return '<p class="quote">操作日前没有可展示的日线。</p>'
+ const W=mini?480:760,H=mini?150:326,L=mini?14:70,B=mini?123:218,R=W-L-(mini?14:10)
+ const low=Math.min(...bars.map(x=>x.low)),high=Math.max(...bars.map(x=>x.high)),spread=high-low||.1
+ const vol=Math.max(1,...bars.map(x=>x.vol)),dx=R/bars.length,y=n=>28+(high-n)/spread*(B-28)
+ const labels=mini?2:5
+ let g='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="日 K 线，红涨绿跌">'
+ for(let i=0;i<5;i++){
+  const v=high-i*spread/4
+  g+='<path d="M'+L+' '+y(v)+'H'+W+'" stroke="#e9eef5"/>'+(mini?'':'<text x="0" y="'+(y(v)+4)+'">'+v.toFixed(2)+'</text>')
+ }
+ bars.forEach((b,i)=>{
+  const x=L+(i+.5)*dx,w=Math.min(dx*.65,20),c=b.close>=b.open?'#df5255':'#0d9984'
+  if(date===b.date)g+='<rect x="'+(x-dx/2)+'" width="'+dx+'" height="'+(H-20)+'" fill="#315cf51a"/><path d="M'+x+' 0V'+(mini?123:300)+'" stroke="#315cf5" stroke-dasharray="4 3"/>'
+  g+='<path d="M'+x+' '+y(b.high)+'V'+y(b.low)+'" stroke="'+c+'"/><rect x="'+(x-w/2)+'" y="'+y(Math.max(b.open,b.close))+'" width="'+w+'" height="'+Math.max(1.4,Math.abs(y(b.open)-y(b.close)))+'" fill="'+c+'"/>'
+  if(!mini&&b.vol!=null)g+='<rect x="'+(x-w/2)+'" y="'+(295-b.vol/vol*53)+'" width="'+w+'" height="'+b.vol/vol*53+'" fill="'+c+'" opacity=".6"/>'
+  const dayOps=ops.filter(o=>o.date===b.date)
+  if(dayOps.length){
+   const cy=y(b.high)-15
+   g+='<circle cx="'+x+'" cy="'+cy+'" r="11" fill="#315bf4"/><text x="'+x+'" y="'+(cy+4)+'" text-anchor="middle" style="fill:white;font-size:13px">'+(dayOps.length>1?dayOps.length:dayOps[0].side[0])+'</text>'
+  }
+  if(i%Math.max(1,Math.ceil((bars.length-1)/(labels-1)))===0&&i<bars.length-3||i===bars.length-1)
+   g+='<text x="'+Math.max(45,Math.min(W-43,x))+'" y="'+(H-4)+'" text-anchor="middle">'+b.date+'</text>'
+ })
+ return g+'</svg>'
+}
+const fmtBar=b=>b?b.date+'　开 '+b.open+'　高 '+b.high+'　低 '+b.low+'　收 '+b.close+(b.vol!=null?'　量 '+b.vol+' '+h.volUnit:''):'移动查看，点击选择操作日'
+function protect(on){
+ masked=on
+ $('.jledger').hidden=on
+ $('#jExport').parentElement.hidden=on
+ $('#jForm [name=gain]').closest('label').hidden=on
+ if(on)picture=false
+ else if(!h.bars.length)picture=!!h.image
+ paint(true)
+}
+function paint(center=false){
+ const panel=$('#jp'),d=$('#jDate').value,idx=h.bars.findIndex(b=>b.date===d)
+ if(masked&&currentOp){
+  const bars=h.bars.filter(b=>b.date<d).slice(-60)
+  panel.innerHTML='<div class="wrap between mb"><h2>回到 '+esc(d)+'</h2>'+badge('仅看操作前','green')+'</div>'+
+   '<div id="candles">'+(bars.length?chart(bars,h.ops.filter(o=>o.date<d),d):'<p class="quote">暂无操作前日线。截图和后续记录会在回忆后展示。</p>')+'</div>'+
+   '<div class="wrap between sub"><span>已收起当日及之后的行情、截图和盈亏</span>'+(!$('#jForm').hidden?'<button id="reveal" type="button" class="link">查看完整记录</button>':'')+'</div>'
+  if($('#reveal'))$('#reveal').onclick=()=>protect(false)
+  return
+ }
+ if(!h.bars.length&&!h.image)return emptyMarket(panel,d)
+ const bars=masked?h.bars.filter(b=>b.date<d):h.bars
+ if(masked&&picture)picture=false
+ if(center&&idx>=0)offset=idx-30
+ offset=Math.min(Math.max(0,offset),Math.max(0,bars.length-60))
+ const win=bars.slice(offset,offset+60)
+ panel.innerHTML='<div class="wrap between mb"><div class="row"><h2>'+(picture?'截图标记':'日 K 线')+'</h2>'+badge(picture?'手动定位':h.adj+' · '+h.bars.length+' 根')+'</div><div class="wrap">'+
+ (h.bars.length&&h.image?'<button class="link" id="swap">'+(picture?'看日线':'看截图')+'</button>':'')+
+ (!h.image?'<button id="attach" class="link">＋ 补充截图</button>':!h.bars.length?'<button id="attach" class="link">＋ 补充日线</button>':'')+
+ (h.bars.length&&!picture?'<label><input type="checkbox" id="blind" '+(masked?'checked':'')+'> 只看操作前</label>':'')+'</div></div>'+
+ (picture?'<p class="sub mb">点击原图标记位置，再填写实际日期和价格。图片仅供对照，不识别图中文字。</p><div id="photo"><img alt="本机导入的 K 线图" src="'+h.image+'">'+[...h.ops.filter(o=>o!==currentOp),draftPoint].filter(o=>o?.x!=null).map(o=>'<span style="left:'+o.x*100+'%;top:'+o.y*100+'%" class="'+(o===draftPoint?'active':'')+'">'+(o===draftPoint?(currentOp?.side[0]||'+'):o.side[0])+'</span>').join('')+'</div><button class="link tiny" id="unmark">清除当前标记</button>':
+ '<div class="sub" id="jQuote">'+(masked?'已隐藏操作当日及之后的日线':fmtBar(h.bars[idx]))+'</div><div id="candles">'+chart(win,masked?h.ops.filter(o=>o.date<d):h.ops,d)+'</div>'+
+ (bars.length>60?'<label class="row tiny">平移<input type="range" id="pan" min="0" max="'+(bars.length-60)+'" value="'+offset+'"></label>':'')+'<div class="wrap between sub"><span>'+(masked?'取消勾选后可重新选点':'点击 K 线选日期，蓝点表示已保存的操作')+'</span><span>'+esc(h.file)+(h.marketUrl?' '+Research.link(h.marketUrl,'原始日线'):'')+'</span></div>')
+ if($('#blind'))$('#blind').onchange=e=>currentOp?protect(e.target.checked):(masked=e.target.checked,paint(true))
+ if($('#swap'))$('#swap').onclick=()=>{masked=false;picture=!picture;paint(true)}
+ if($('#attach'))$('#attach').onclick=()=>imports(picture?'bars':'image')
+ if($('#pan'))$('#pan').onchange=e=>{offset=+e.target.value;paint()}
+ if(picture){
+  $('#photo').onclick=e=>{
+   const r=e.currentTarget.getBoundingClientRect()
+   if($('#jForm').hidden)return toast('请先返回交易详情，再调整标记。')
+   dirty=true;draftPoint={x:(e.clientX-r.left)/r.width,y:(e.clientY-r.top)/r.height}
+   paint();$('#jDate').focus({preventScroll:true})
+  }
+  $('#unmark').onclick=()=>{if($('#jForm').hidden)return toast('请先返回交易详情。');dirty=true;draftPoint=null;paint()}
+ }else{
+  const svg=$('#candles svg')
+  if(!svg)return
+  const at=e=>{const r=svg.getBoundingClientRect();return win[Math.floor(((e.clientX-r.left)/r.width*760-70)/680*win.length)]}
+  svg.onpointermove=e=>{$('#jQuote').textContent=fmtBar(at(e))}
+  svg.onpointerleave=()=>{$('#jQuote').textContent=masked?'已隐藏操作当日及之后的日线':fmtBar(h.bars[idx])}
+  if(!masked)svg.onclick=e=>{const b=at(e);if(b){const saved=h.ops.find(x=>x.date===b.date);if(saved&&!dirty){show(saved,true);focusEdit();return}if($('#jForm').hidden)return toast('请先返回交易详情，再修改日期。');dirty=true;$('#jDate').value=b.date;paint();if(currentOp)toast('正在修改这笔操作的日期，保存后生效。')}}
+ }
+}
+
+function table(){
+ const a=J.accounting(h.ops)
+ const rows=h.ops.map(o=>{
+  const value=o.gain!=null?o.gain:a.map[o.uid]
+  const pnl=value==null?'—':'<button data-profit="'+o.uid+'" class="'+(value>0?'up':value<0?'down':'')+'">'+(o.gain!=null?esc(J.facts(h,o).declared):money(value)+' <small>估算</small>')+'</button>'
+  return '<tr data-op="'+o.uid+'" class="'+(o===currentOp?'focus':'')+'"><td>'+o.date+' '+esc(o.time)+'</td><td class="'+(J.passive(o)?'':J.enter(o)?'up':'down')+'">'+o.side+'</td><td>'+(o.price??'—')+'</td><td>'+(o.qty??'—')+'</td><td>'+pnl+'</td><td><button class="link">编辑</button></td></tr>'
+ }).join('')
+ return '<section class="card jledger"><div class="wrap between mb"><h2>操作记录　'+h.ops.length+'</h2><div class="wrap"><button class="link" id="addOps">导入交割记录</button><button id="newOp" class="light">＋ 新增操作</button></div></div>'+
+ (rows?'<div class="scroll"><table><thead><tr><th>操作时间</th><th>方向</th><th>成交价</th><th>数量</th><th>盈亏</th><th></th></tr></thead><tbody>'+rows+'</tbody></table></div><details class="mt"><summary>'+(a.invalid?'查看盈亏说明':'累计卖出盈亏（估算） '+money(a.realized)+'　剩余 '+a.qty+' 股')+'</summary><p class="sub">'+(a.invalid?esc(a.invalid)+'。':'')+'单笔优先展示你填写或导入的盈亏。累计值按成交和移动平均成本另算，费用留空按零，不含分红和浮动盈亏。</p></details>':'<div class="quote">在图上点选日期，或导入成交记录。'+examples+'</div>')+'</section>'
+}
+function explain(o){
+ const a=J.accounting(h.ops),value=a.map[o.uid]
+ popup('这笔盈亏怎么算？','<div class="gap">'+(o.gain!=null?'<p>你填写或导入的盈亏为 <b>'+esc(J.facts(h,o).declared)+'</b>，表格优先显示这个数字。</p>':'')+
+ (value!=null?'<p>按成交估算为 <b>'+money(value)+'</b>。</p><p>卖出 '+o.qty+' 股 × '+o.price+' 元，减去卖出费用 '+amount(o.fee||0)+' 元和分摊的持股成本 '+amount(Math.round(o.qty*o.price*100)/100-(o.fee||0)-value)+' 元。</p>':'<p>没有足够的卖出成交或持仓成本，无法单独估算这笔盈亏。</p>')+
+ '<small>成本按移动加权平均法分摊，包含已录入的买入费用。两种数字不会相加。</small></div>')
+}
+function fields(o){
+ const num=(k,label,ph)=>'<label>'+label+'<input name="'+k+'" inputmode="decimal" value="'+esc(o[k])+'" placeholder="'+ph+'"></label>'
+ return '<form id="jForm" tabindex="-1" class="card gap"><div class="row between"><h2>'+(currentOp?'编辑这笔操作':'记录一笔操作')+'</h2></div>'+
+ '<div class="duo"><label>操作日期<input required type="date" max="'+J.isoToday()+'" id="jDate" name="date" value="'+esc(o.date)+'"></label><label>时间<input type="time" name="time" value="'+esc(o.time)+'"></label></div>'+
+ '<div class="duo"><label>操作<select name="side">'+opts(J.sides,o.side)+'</select></label><label>盈亏 <span class="sub">亏损填负数</span><div class="junit"><input name="gain" inputmode="decimal" placeholder="如 -350" value="'+esc(o.gain)+'"><select aria-label="盈亏单位" name="unit">'+opts(['元','%'],o.unit)+'</select></div></label></div>'+
+ '<div id="fills"><div class="trio">'+num('price','成交价','元')+num('qty','成交数量','股')+num('fee','合计费用','元')+'</div></div>'+
+ '<div class="say">'+fox('wave',76)+'<p>'+(h.realTrial&&o.side==='加仓'&&(o.hyp||o.reference?.hyp)&&!o.turns?.length?'先核对模拟成交，点「和小k聊聊」。你可以自己回答，也可以试试四句模拟回答。':'先核对一下这笔操作。准备好了，我们再聊聊当时的想法。')+'</p></div>'+
+ '<div class="wrap between"><button class="outline" type="submit">保存交易</button><button class="primary" type="submit" value="chat">'+(o.turns?.length?'继续和小k聊':'和小k聊聊')+' →</button></div>'+
+ (o.reviewed===snapshotKey(h,o)&&o.uid?'<button type="button" class="link" id="showLast">查看上次复盘</button>':'')+
+ (currentOp?'<button type="button" class="sub" id="deleteOp">删除本笔操作</button>':'')+'</form>'
+}
+function show(o,selected=false){
+ masked=false
+ dirty=false
+ currentOp=o||null;draftPoint=o?.x!=null?{x:o.x,y:o.y}:null
+ main.innerHTML='<div class="wrap top between"><div class="wrap"><button class="link" id="jBack">‹ 我的复盘</button><h1>'+esc(h.title)+'</h1>'+badge(h.foxDemo?'模拟行情 · 模拟操作':h.demo?'真实行情 · 模拟操作':h.temporary?'临时记录':'个人记录',h.demo||h.temporary?'warm':'green')+'</div><div class="wrap">'+(h.source?'<a target="_blank" rel="noreferrer" href="'+esc(h.source)+'">日线来源 ↗</a>':'')+(h.url||h.secondary?'<a target="_blank" rel="noreferrer" href="'+esc(h.url||h.secondary)+'">'+(h.url?'财报原文':'日线复核')+' ↗</a>':'')+'<button class="outline" id="jExport">导出复盘</button></div></div>'+
+ '<div class="grid journal"><div class="stack"><section class="card" id="jp"></section>'+table()+'</div><div id="conversation"><button id="editAgain" class="link mb" hidden>‹ 返回交易详情</button>'+fields(o||{})+'<section class="card gap" id="talk" hidden></section><section class="card gap" id="report" hidden></section></div></div>'
+ $('#jBack').onclick=()=>nav(3)
+ $('#jExport').onclick=exportReview
+ $('#addOps').onclick=()=>imports('ops')
+ $('#newOp').onclick=()=>{masked=false;show();focusEdit()}
+ bindTemplates()
+ all('[data-op]').forEach(row=>row.onclick=()=>{show(h.ops.find(x=>x.uid===row.dataset.op),true);focusEdit()})
+ all('[data-profit]').forEach(b=>b.onclick=e=>{e.stopPropagation();explain(h.ops.find(x=>x.uid===b.dataset.profit))})
+ if($('#showLast'))$('#showLast').onclick=()=>{if(mayLeave()){dirty=false;report(h,o)}}
+ if($('#deleteOp'))$('#deleteOp').onclick=()=>{
+  popup('移除这笔操作？','<p>这笔操作的对话会移除，已保存的复盘笔记会保留。其他记录将重新核算。</p><button id="doDelete" class="outline mt">确认移除</button>')
+  $('#doDelete').onclick=()=>{h.ops=h.ops.filter(x=>x!==o);dlg.close();persist(h);show(h.ops[0])}
+ }
+ const form=$('#jForm')
+ form.oninput=()=>{dirty=true}
+ const adjust=()=>$('#fills').hidden=J.passive({side:form.elements.side.value})
+ form.elements.side.onchange=adjust;adjust()
+ $('#jDate').onchange=()=>paint(true)
+ form.onsubmit=e=>{
+  e.preventDefault()
+  try{
+   if(!o&&h.ops.length>=500)throw Error('同一复盘最多 500 笔操作')
+   const x=Object.fromEntries(new FormData(form))
+
+   for(const k of ['qty','price','fee','gain'])x[k]=J.passive(x)&&k!=='gain'?null:J.numeric(x[k])
+   J.validate(x,h)
+   const next={...o,...x,x:draftPoint?.x,y:draftPoint?.y,uid:o?.uid||uid(),file:o?.file||'手动录入',rev:(o?.rev||0)+1}
+   if(o&&['date','time','side','price','qty','gain','fee','unit'].some(k=>o[k]!==next[k])){delete next.reviewed;delete next.ai}
+   if(o)h.ops[h.ops.indexOf(o)]=next;else h.ops.push(next)
+   h.ops=J.sort(h.ops);h.last=next.uid;masked=false;show(next,e.submitter?.value==='chat')
+   if(e.submitter?.value==='chat')begin(h,next)
+   else{persist(h);toast('交易已保存')}
+  }catch(err){toast(err.message)}
+ }
+ if(o&&(selected||h.realTrial&&!o.reviewed))protect(true);else paint(true)
+}
+
+const keys=['why','info','hyp','later']
+const names=['当时的理由','信息来源','原先的预期','后来的变化']
+const short=(s,n=54)=>s&&s.length>n?s.slice(0,n)+'…':s
+function warmQuestion(o,i){
+ const when=+o.date.slice(5,7)+' 月 '+ +o.date.slice(8)+' 日'
+ const action=J.passive(o)?'选择了'+o.side:(o.price?'以 '+o.price+' 元':'')+o.side+'了'+(o.qty?' '+o.qty+' 股':'')
+ if(!i)return when+'，你'+action+'。还记得当时做这个决定的原因吗？'
+ if(i===1){
+  if(/截图|转发|群里|朋友/.test(o.why))return '还记得那条消息最早的出处吗？'
+  if(/回调|下跌|跌|价格|便宜/.test(o.why))return '除了价格变化，还有什么信息影响了你的决定？'
+  return '我们往前想一步。当时你手里有哪些信息？'
+ }
+ if(i===2)return /订单|销量|业务|利润/.test(o.info+o.why)?'你原本期待这些数据发生什么变化？':'你当时期待发生什么，才觉得这个判断站得住？'
+ return '我们再把时间往后拨。后来有什么事，让你改变或保留了最初的想法？'
+}
+async function ask(payload){
+ if(typeof WebReview!=='undefined')return WebReview.ask(payload)
+ if(location.protocol==='file:')throw Error('OFFLINE')
+ const r=await fetch('/api/review',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),signal:AbortSignal.timeout(90000)})
+ const d=await r.json()
+ if(!r.ok)throw Error(d.error||'OFFLINE')
+ return d
+}
+const errorHint=e=>({BUSY:'本机模型正忙',OFFLINE:'本机模型未连接',BOUNDARY:'只聊历史决定，跳过预测和交易指令',INVALID:'这次回答没通过核验'})[e.message]||'本机模型暂不可用'
+function respond(o,i){
+ const recent=o.turns.at(-1)?.answer
+ if(!i||i===4)return ''
+ if(!recent||/不记得|记不清|忘了|不确定/.test(recent))return '没关系，这里先留白。'
+ if(i===1&&/担心|害怕|紧张|焦虑|怕|慌/.test(recent))return '谢谢你愿意说出当时的感受。'
+ if(i===2&&/没.*(原文|核实)|只看.*截图/.test(recent))return '那我们先把这条消息标成待核实。'
+ if(i===3)return '我记下你的预期了。'
+ return i===1?'好，我们再往前想一步。':'我记下了。'
+}
+function chat(item,o){
+ const box=$('#talk')
+ const active=()=>tab===3&&h===item&&currentOp===o&&box.isConnected
+ let seq=0
+ const draw=(pending=false)=>{
+  if(!active())return
+  const i=o.turns.length,k=keys[i]
+  const ref=o.reference?.[k]
+  protect(i<3)
+  if(i<3&&$('#reveal'))$('#reveal').remove()
+  const earlier=i===3&&!pending&&Notebook.earlier(records,item,o)
+  const msg=i<4?(respond(o,i)+(o.pendingAsk||warmQuestion(o,i)).replace(/^我们往前想一步。/,'')):'谢谢你把这次经历说给我听。我们一起看看，哪些是当时就知道的，哪些是后来才知道的。'
+  box.innerHTML='<div class="row between"><h2>和小k聊聊</h2>'+badge(i<4?(i+1)+' / 4 · '+names[i]:'回忆已整理','green')+'</div>'+
+  (i?'<details class="dialogue"><summary>之前的对话 · '+i+' 条</summary>'+o.turns.map((t,j)=>'<div class="history"><small>小k　'+esc(t.question)+'</small><p>'+esc(t.answer||'已跳过')+'</p><button class="link tiny" data-revise="'+j+'">改一下</button></div>').join('')+'</details>':'')+
+  (i&&o.turns.at(-1).answer?'<div class="myReply">'+esc(short(o.turns.at(-1).answer,82))+'</div>':'')+
+  '<div class="say" aria-live="polite">'+fox(pending?'think':i===4?'happy':i?'listen':'wave',82)+'<div><b>小k</b><p>'+esc(pending?'我想想，接下来我们聊哪一点…':msg)+'</p></div></div>'+
+  (i===3&&!pending?'<p class="phaseNote">现在可以对照后续行情和盈亏了。</p>':'')+
+  (earlier?'<details class="memory"><summary>上次复盘同一标的，你留下了一句话</summary><small>'+esc(earlier.date)+' 的复盘笔记 · 事后记录</small><p>'+esc(earlier.text)+'</p><b>这次的决定，有用到这条经验吗？</b></details>':'')+
+  (pending?'<button id="skipWait" class="link">直接用引导问题</button>':(o.aiHint?'<small>'+esc(o.aiHint)+'</small>':'')+
+  (k?'<textarea id="answer" maxlength="300" rows="3" aria-label="'+names[i]+'" placeholder="想到什么就写什么，记不清可以跳过"></textarea>'+
+   (ref&&!(i===1&&o.published>=o.date)?'<details><summary class="sub">查看原记录中的备注</summary><p>'+esc(ref)+'</p><button id="useRef" class="link tiny">引用这段话</button></details>':'')+
+   (i===1?'<label>材料发布日期（可选）<input id="published" type="date" max="'+J.isoToday()+'" value="'+esc(o.published)+'"></label>':'')+
+   '<div class="wrap between"><button id="skip" class="link">跳过</button><button id="send" class="primary">'+(i===3?'回答并复盘':'发送 →')+'</button></div>':'')+
+   '<button id="finish" class="'+(k?'outline':'primary')+' full">'+(k?'直接生成复盘':'生成复盘')+'</button>')
+  if(item.realTrial&&!pending&&!i&&o.reference?.hyp&&o.side==='加仓'){
+   box.insertAdjacentHTML('beforeend','<button class="light full" id="trialAnswers">用四句模拟回答体验复盘</button>')
+   $('#trialAnswers').onclick=()=>{
+    if($('#answer').value.trim()&&!confirm('改用模拟回答？当前未发送的文字将被替换。'))return
+    o.turns=keys.map((k,j)=>{const question=warmQuestion(o,j);o[k]=o.reference[k];return {question,answer:o[k]}})
+    dirty=false;persist(item);analyse(item,o)
+   }
+  }
+  if(!pending&&i>0)box.scrollIntoView({block:'nearest'})
+  if(pending){
+   $('#skipWait').onclick=()=>{seq++;o.aiHint='引导问题';draw()}
+   return
+  }
+  if(k){
+   $('#answer').oninput=()=>{dirty=true}
+   if($('#published'))$('#published').oninput=()=>{dirty=true}
+   if($('#useRef'))$('#useRef').onclick=()=>{$('#answer').value=ref;dirty=true;$('#answer').focus()}
+   $('#answer').onkeydown=e=>{if(e.key==='Enter'&&e.ctrlKey&&!e.isComposing)$('#send').click()}
+   $('#send').onclick=()=>submit(false,i===3)
+   $('#skip').onclick=()=>submit(true,false)
+  }
+  all('[data-revise]').forEach(b=>b.onclick=()=>{
+   const j=+b.dataset.revise,t=o.turns[j]
+   popup('修改回答','<div class="gap"><p>'+esc(t.question)+'</p><textarea maxlength="300" id="revise">'+esc(t.answer)+'</textarea>'+(j===1?'<label>材料发布日期<input type="date" id="editPub" value="'+esc(o.published)+'" max="'+J.isoToday()+'"></label>':'')+'<button class="primary" id="updateAnswer">保存回答</button></div>')
+   $('#updateAnswer').onclick=()=>{
+    if($('#editPub')&&!$('#editPub').checkValidity())return $('#editPub').reportValidity()
+    if($('#editPub'))o.published=$('#editPub').value
+    t.answer=$('#revise').value.trim();o[keys[j]]=t.answer;delete o.ai;delete o.pendingAsk;delete o.reviewed
+    const draft=$('#answer')?.value||'',pub=$('#published')?.value
+    persist(item);dlg.close();draw();if($('#answer'))$('#answer').value=draft;if($('#published'))$('#published').value=pub||''
+   }
+  })
+  $('#finish').onclick=()=>submit(false,true)
+  async function submit(skip,finish){
+   if(skip&&$('#answer')?.value.trim()&&!confirm('跳过会放弃这句话，继续吗？'))return
+   const text=skip?'':$('#answer')?.value.trim()||''
+   if(k&&!skip&&!finish&&!text)return toast('可以写一句，也可以点跳过。')
+   if($('#published')&&!$('#published').checkValidity())return $('#published').reportValidity()
+   if($('#published'))o.published=$('#published').value
+   if(k&&(text||skip)){
+    o[k]=text;o.turns.push({question:msg,answer:text})
+    delete o.ai;delete o.pendingAsk;delete o.reviewed
+   }
+   dirty=false;persist(item)
+   if(finish)return analyse(item,o)
+   if(skip||i===3||location.protocol==='file:'){o.aiHint='';draw();return}
+   const token=++seq
+   draw(true)
+   try{
+    const response=await ask({phase:'talk',turn:keys[i+1],why:o.why,info:o.info,hyp:o.hyp})
+    if(!active()||seq!==token)return
+    o.pendingAsk=response.questions.ask
+    o.aiHint=response.guided?'':response.questions.generated?'本机 AI 追问':'本机 AI 辅选问题'
+    persist(item)
+   }catch(e){if(!active()||seq!==token)return;o.aiHint=errorHint(e)+' · 使用引导问题'}
+   draw()
+  }
+ }
+ draw()
+}
+function session(o){
+ if(!o.turns){
+  o.reference=Object.fromEntries(keys.map(k=>[k,o[k]||'']))
+  o.turns=[]
+  for(const k of keys)o[k]=''
+  o.origin='用户回答'
+  delete o.ai
+ }
+ return o
+}
+function begin(item,o){
+ session(o)
+ persist(item)
+ const form=$('#jForm')
+ form.hidden=true
+ $('#talk').hidden=false
+ $('#report').hidden=true
+ $('#editAgain').hidden=false
+ $('#editAgain').onclick=()=>{if(mayLeave()){show(o);focusEdit()}}
+ chat(item,o)
+ $('#conversation').scrollIntoView({block:'start'})
+}
+function snapshotKey(item,o){return JSON.stringify(J.cards(item,o))}
+async function analyse(item,o){
+ const box=$('#report'),token=++ticket
+ const active=()=>token===ticket&&box.isConnected&&tab===3&&item===h&&currentOp===o
+ if(!active())return
+ $('#talk').hidden=true
+ $('#jForm').hidden=true
+ $('#editAgain').hidden=false
+ $('#editAgain').onclick=()=>{if(mayLeave()){show(o);focusEdit()}}
+ box.hidden=false
+ box.innerHTML='<div class="say" role="status">'+fox('think',88)+'<div><b>小k</b><p>我在整理你的原话，先看当时的线索，再核对后来的变化。</p><button id="basic" class="link tiny">先看基础复盘</button></div></div>'
+ $('#conversation').scrollIntoView({block:'start'})
+ const cards=J.cards(item,o),basis=snapshotKey(item,o)
+ function done(ai,error=''){
+  if(!active())return
+  ticket++;o.ai=ai;o.reviewed=basis;persist(item);report(item,o,error)
+ }
+ if(location.protocol==='file:')return done(null)
+ if(typeof WebReview!=='undefined'){
+  const prepared=WebReview.example(item,o,basis)
+  if(prepared)return done(prepared)
+ }
+ $('#basic').onclick=()=>done(null,'已选择基础复盘')
+ try{
+  const past=await ask({phase:'past',past:cards.past})
+  if(!active())return
+  const later=await ask({phase:'later',...cards})
+  done({...past.questions,...later.questions,basis,model:later.model})
+ }catch(e){done(null,e.message==='GUIDED'?'':errorHint(e))}
+}
+
+function headline(item,o){
+ const f=J.facts(item,o)
+ if(o.published>o.date)return '这份材料的发布日期比你'+o.side+'晚了 '+Math.round((Date.parse(o.published)-Date.parse(o.date))/86400000)+' 天。我们可以用它检验预期，但不能据此认定你当时看过原文。'
+ if(o.published===o.date)return '材料和操作在同一天。还得知道具体时间，才能确定你当时是否看得到它。'
+ if(f.outside)return '成交价不在当天的高低价之间。先核对成交价和复权方式，再看价格变化。'
+ if(!o.hyp)return '还不清楚你当时期待什么。只看盈亏，很难判断这次决定是否符合初衷。'
+ if(!o.later)return '我们找到了当时的预期。还缺一条后来的事实，能帮你检验这个想法。'
+ const metric=J.finding(item,o).match(/笔记中的[^。]+个百分点。/)
+ if(metric)return metric[0]+'先确认比较的是同一时期、同一指标。'
+ return '你记下了最初的预期，也补上了后来的变化。再想想，哪条新信息真正改变了你的判断？'
+}
+function summaryRows(item,o){
+ const f=J.facts(item,o),change=f.prices.at(-1)
+ return [
+  ['当时的信息',o.info||'还没想起来'],
+  ['原先的预期',o.hyp||'暂未记录'],
+  ['实际操作',o.side+(o.qty&&!J.passive(o)?' '+o.qty+' 股':'')+(o.why?' · '+o.why:'')],
+  ['后来的变化',o.later||(change?'到 '+change.date+'，收盘较'+(f.exact?'成交价':'当日收盘')+'变化 '+pct(change.pct)+'，仅反映价格。':'暂无后续材料')]
+ ]
+}
+function report(item,o,error=''){
+ const ai=o.ai?.basis===snapshotKey(item,o)?o.ai:null
+ protect(false)
+ const note=Notebook.forOp(o.uid)
+ const draft=note?.text||'',lens=Analyst.lens(item,o)
+ const options=[...new Set([lens.notes[0],ai?.draft||ai?.lesson||lens.notes[1],lens.notes[2]])]
+ const box=$('#report')
+ $('#jForm').hidden=true;$('#talk').hidden=true;box.hidden=false
+ $('#editAgain').hidden=false
+ $('#editAgain').onclick=()=>{if(mayLeave()){show(o);focusEdit()}}
+ box.innerHTML='<div class="wrap between"><h2>'+o.date+' · '+o.side+'</h2>'+badge(ai?.prepared?'AI 示例 · 预先生成':ai?ai.model==='浏览器端模型'?'浏览器 AI 复盘':'本机 AI 复盘':'基础复盘','green')+'</div>'+
+ (error?'<small>'+esc(error)+'，保留原始记录与计算结果。</small>':'')+
+ '<div id="story"></div><div id="research"></div>'+
+ '<details><summary>回看这次决定</summary><dl class="four">'+summaryRows(item,o).map(([label,v])=>'<dt>'+label+'</dt><dd>'+esc(short(v))+'</dd>').join('')+'</dl></details>'+
+ '<div class="wrap between"><h2>复盘笔记</h2><small id="noteStatus">'+(note?'已保存':'')+'</small></div><textarea id="lesson" aria-label="复盘笔记" maxlength="1200" rows="4" placeholder="写下自己的想法，或从下方选择一句">'+esc(draft)+'</textarea>'+
+  '<div class="suggestions"><small>推荐笔记 · 点击添加，可继续修改</small>'+options.map((x,i)=>'<button class="suggest" data-pick="'+i+'">'+(ai&&x===(ai.draft||ai.lesson)?'<small>AI 参考 · </small>':'')+esc(x)+'</button>').join('')+'</div>'+
+ '<div class="wrap between"><button id="again" class="link">继续聊聊</button><button id="keep" class="primary">保存复盘笔记</button></div>'
+ const refresh=failed=>Story.mount(item,o,lens,failed)
+ refresh(false)
+ Research.mount(item,o,persist,ask,refresh)
+ all('[data-pick]').forEach(b=>b.onclick=()=>append(options[+b.dataset.pick]))
+ function append(t){
+  const input=$('#lesson')
+  if(input.value.includes(t))return input.focus()
+  const next=input.value+(input.value?'\n':'')+t
+  if(next.length>1200)return toast('笔记最多 1200 字，原文已保留。')
+  input.value=next;input.oninput();input.focus()
+ }
+ $('#lesson').oninput=()=>{dirty=true;$('#noteStatus').textContent='待保存'}
+ $('#keep').onclick=()=>{
+  const text=$('#lesson').value.trim()
+  if(!text)return toast('先写点想记住的事吧。')
+  if(Notebook.write(item,o,text,note?.tag)){
+   dirty=false;$('#noteStatus').textContent='已保存';toast('已保存到「复盘笔记」')
+  }
+ }
+ $('#again').onclick=()=>{if(mayLeave()){dirty=false;begin(item,o)}}
+ $('#conversation').scrollIntoView({block:'start'})
+}
+function exportReview(){
+ const a=J.accounting(h.ops)
+ const txt=['小k笔记 · '+h.title,h.demo?'练习记录':'个人复盘',h.file||h.imgFile,h.adj||(h.image?'截图':'暂无日线'),a.invalid||'累计卖出盈亏估算 '+money(a.realized)+'（移动加权成本，未填费用按零，不含股息和浮盈亏）',
+ ...h.ops.map(o=>{
+  const ai=o.ai?.basis===snapshotKey(h,o)?o.ai:null
+  return '\n—— '+o.date+' '+(o.time||'')+' '+o.side+' ——\n'+(o.price??'—')+' 元 × '+(o.qty??'—')+' 股，费用 '+(o.fee??'—')+'，盈亏 '+J.facts(h,o).declared+'\n'+
+  summaryRows(h,o).map(row=>row.join(' · ')).join('\n')+'\n'+(o.turns?headline(h,o):'')+'\n'+(ai?.afterQuestion||'')+'\n复盘笔记 · '+(Notebook.forOp(o.uid)?.text||'未保存')
+ })].join('\n')
+ download('小k笔记-历史复盘.txt',txt)
+}
+return {preview,detail,outcome,init,home,imports,reset,oldNotes,exists,reopen,count:()=>records.length}
+})()
 </script><script>const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)],main=$('#main'),dlg=$('dialog')
 const esc=v=>String(v??'').replace(/[&<>"']/g,t=>'&#'+t.charCodeAt(0)+';')
-const key='echo.v1',defaults={custom:[],tasks:[],logs:[],answers:{},seen:{}}
-let db,tab=0,id='A',stage=1,mode='k',ticket=0,health='ok',busy=false,timer,current,editing=null
-try{db=JSON.parse(localStorage.getItem(key))||defaults}catch{db=defaults}
-const names=()=>[['A','海岚零部件'],['B','云谷制造'],['C','贵州茅台'],...db.custom.map(c=>[c.id,c.name])]
-function toast(msg){$('#toast').textContent=msg;clearTimeout(timer);timer=setTimeout(()=>$('#toast').textContent='',3500)}
-function save(){try{localStorage.setItem(key,JSON.stringify(db))}catch{toast('本机存储不可用，请勿刷新。')}}
+let tab=3,ticket=0,timer
+function toast(msg){if(dlg.open){let error=dlg.querySelector('.notice');if(!error){error=document.createElement('p');error.className='notice error mt';dlg.append(error)}error.textContent=msg;error.scrollIntoView({block:'nearest'});return}$('#toast').textContent=msg;clearTimeout(timer);timer=setTimeout(()=>$('#toast').textContent='',3500)}
 function popup(title,html){dlg.innerHTML='<div class="row between mb"><h2>'+title+'</h2><button class="close" aria-label="关闭">×</button></div>'+html;$('.close').onclick=()=>dlg.close();dlg.showModal()}
-function nav(n){tab=n;ticket++;all('nav button').forEach((x,i)=>x.classList.toggle('on',i===n));window.scrollTo(0,0);if(n===0)replay();if(n===1)rules();if(n===2)logs()}
-all('nav button').forEach((x,i)=>x.onclick=()=>{editing=null;nav(i)})
 const badge=(s,k='')=>'<span class="tag '+k+'">'+esc(s)+'</span>'
 const amount=n=>n.toLocaleString('zh-CN',{minimumFractionDigits:2,maximumFractionDigits:2})
-async function get(k,s){
- const u=db.custom.find(x=>x.id===k)
- if(u){const c={...u,p:u.p.slice(0,s+1)}
- if(s<2){delete c.memory;delete c.sell;if(!s||!c.at||c.at>=c.time||c.time.startsWith(c.at)){delete c.at;delete c.report}}
- return c}
- if(window.localCases)return window.localCases[k][s]
- const res=await fetch('/api/snapshot?id='+encodeURIComponent(k)+'&stage='+s,{signal:AbortSignal.timeout(5500)})
- if(!res.ok)throw Error('无法加载记录')
- return res.json()
+
+function nav(n){
+ tab=n;ticket++
+ all('nav button').forEach(x=>x.classList.toggle('on',+x.dataset.nav===n))
+ window.scrollTo(0,0)
+ if(n===3)Desk.home()
+ else Notebook.wall()
 }
-function timeline(c){
- const rows=[[c.buy+' 09:50','计划',c.plan],[c.buy+' 10:05','建仓','买入 100 股 × '+amount(c.p[0])+' 元']]
- if(stage>0)rows.push([c.time.replace('T',' '),'加仓','买入 100 股 × '+amount(c.p[1])+' 元'])
- if(stage&&c.news)rows.push([c.day+' 09:10',id==='C'?'笔记':'简讯',c.news])
- if(c.at&&stage)rows.push([c.at.replace('T',' '),'公告',c.report,c.url])
- if(stage===2)rows.push([c.sell+' 14:20','卖出','卖出 200 股 × '+amount(c.p[2])+' 元'])
- rows.sort((a,b)=>a[0].localeCompare(b[0]))
- return rows.map(([time,t,body,url])=>'<div class="events"><time>'+time.slice(5)+'</time><div>'+badge(t,t==='公告'?'warm':/加仓|建仓/.test(t)?'blue':'')+'</div><p>'+esc(body)+(url?'<a target="_blank" rel="noopener noreferrer" href="'+url+'">巨潮资讯 · 三季报第 1 页 ↗</a>':'')+'</p></div>').join('')
+all('nav button').forEach(x=>x.onclick=()=>nav(+x.dataset.nav))
+$('#logo').innerHTML=fox('happy',48)
+$('#replayTour').onclick=tutorial
+$('#about').onclick=()=>{
+ const offline=location.protocol==='file:'
+ popup('和小k一起复盘','<div class="gap"><p>可以从单只证券的交割单开始，也可以导入日线或截图，再补充成交。点选一笔操作，核对价格和数量，就能开始聊天。截图需要手动标记。</p><p>小k会先听你回想当时的决定，再和你核对后来的变化。'+(offline?'单文件版用预设问题和内置的三份财报摘录演示复盘，无需联网。点击原文链接会打开外部网站。':'点击联网查询后，仅用沪深股票代码和日期范围查询腾讯日线、巨潮资讯公告或东方财富公开数据。')+'公告日期不代表盘中已知，标题匹配不能证明传闻。任何问题都可以跳过。笔记由你确认后才会出现在便签墙。</p><p>交易和笔记保存在当前浏览器，未加密。图片和表格留在浏览器，'+(offline?'单文件版不会把对话发送给模型。':typeof WebReview!=='undefined'?'对话和笔记原文留在浏览器。模拟回答使用预先生成的示例。个人回答在浏览器内分析，若设备没有就绪的中文模型，则使用引导问题和基础复盘。点击联网查询会把证券代码和操作日期发给本站，再按日期范围查询公开数据。':'访谈文字和必要摘要仅发送给本机模型。模型可能理解有误，请核对原始材料。')+'</p><button id="watch" class="light">重看小k引导</button></div>')
+ $('#watch').onclick=()=>{dlg.close();tutorial()}
 }
-function chart(c){
- const mobile=innerWidth<600,W=mobile?380:740,H=mobile?226:265,n=[44,62,78][stage],a=c.p[0],b=c.p[1],end=c.p.at(-1)
- const pts=[0,.16,.27,.4,.55,.68,.85,1],scale=a/10
- const vals=[8.9,9.37,9.08,9.88,10.31,9.89,10.5,10].map(x=>x*scale)
- if(stage>0){pts[7]=1;vals[7]=a;pts.forEach((x,i)=>pts[i]=x*44/62);pts.push(.78,.88,1);vals.push(a*.985,b*.985,b)}
- if(stage===2){pts.forEach((x,i)=>pts[i]=x*62/78);pts.push(.9,1);vals.push(end*.96,end)}
- const limit=W-58,step=(limit-16)/n,X=i=>10+i*step,base=H-71
- let prev=vals[0],seed=21,rng=()=>((seed=seed*16807%2147483647)/2147483647)
- const series=Array.from({length:n+1},(_,i)=>{
- const t=i/n;let j=1;while(pts[j]<t)j++
- let close=vals[j-1]+(vals[j]-vals[j-1])*(t-pts[j-1])/(pts[j]-pts[j-1])+scale*(rng()-.5)*.26
- const m=[44,62,78].indexOf(i)
- if(m>=0)close=c.p[m]
- const open=prev+(rng()-.5)*.12*scale;prev=close
- return {close,open,high:Math.max(open,close)+rng()*.18*scale,low:Math.min(open,close)-rng()*.15*scale,vol:rng()*22+6,m}})
- const hi=Math.max(...series.map(q=>q.high))+.22*scale,lo=Math.min(...series.map(q=>q.low))-.2*scale
- const y=v=>24+(hi-v)/(hi-lo)*(base-24),line=path=>'<path d="'+path+'" fill="none" stroke="#dfe5ee" stroke-dasharray="3 3"/>'
- let svg='',labels='',ma='',trend=''
- for(let j=0;j<5;j++){let yy=24+j*(base-24)/4;svg+=line('M6 '+yy+' H'+limit)+'<text x="'+(W-2)+'" y="'+(yy+4)+'" text-anchor="end">'+(hi-j*(hi-lo)/4).toFixed(2)+'</text>'}
- series.forEach(({close,open,low,high,vol,m},i)=>{
- const x=X(i),red=close>=open,col=red?'#e04c51':'#0a9c82',w=step*.66
- trend+=(i?'L':'M')+x+' '+y(close)
- if(i>=4)ma+=(i===4?'M':'L')+x+' '+y(series.slice(i-4,i+1).reduce((v,r)=>v+r.close,0)/5)
- svg+='<g fill="'+col+'"><rect x="'+(x-w/2)+'" width="'+w+'" y="'+(H-32-vol)+'" height="'+vol+'" opacity=".48"/>'
- if(mode==='k')svg+='<path stroke="'+col+'" d="M'+x+' '+y(high)+' V'+y(low)+'"/><rect x="'+(x-w/2)+'" width="'+w+'" y="'+Math.min(y(open),y(close))+'" height="'+Math.max(1,Math.abs(y(open)-y(close)))+'"/>'
- svg+='</g>'
- if(m>=0){let yy=Math.max(12,y(high)-20);labels+=line('M'+x+' '+yy+' V'+(H-28))+'<rect x="'+(x-17)+'" y="'+(yy-11)+'" rx="5" width="34" height="20" fill="'+(m===2?'#213353':'#335ef3')+'"/><text fill="white" text-anchor="middle" x="'+x+'" y="'+(yy+3)+'">'+['建仓','加仓','卖出'][m]+'</text><text text-anchor="middle" x="'+x+'" y="'+(H-7)+'">'+[c.buy,c.day,c.sell][m].slice(5)+'</text>'}
- })
- $('#plot').innerHTML='<svg viewBox="0 0 '+W+' '+H+'" fill="#7c899e" font-size="11" aria-label="模拟路径，仅用于演示">'+svg+(mode==='line'?'<path d="'+trend+'" stroke="#305bf0" stroke-width="2" fill="none"/>':'')+'<path d="'+ma+'" stroke="#edac3c" stroke-width="1.7" fill="none"/>'+labels+'<text x="7" y="'+(H-7)+'">更早</text></svg><output hidden></output>'
- const root=$('#plot'),out=$('#plot output')
- root.onpointermove=e=>{let q=series[Math.max(0,Math.min(n,Math.round(((e.clientX-root.getBoundingClientRect().left)/root.clientWidth*W-10)/step)))];out.hidden=false;out.textContent='模拟  开 '+amount(q.open)+'  高 '+amount(q.high)+'  低 '+amount(q.low)+'  收 '+amount(q.close)}
- root.onpointerleave=()=>out.hidden=true
+$('#data').onclick=()=>{
+ popup('管理本地数据','<p>当前浏览器中有 '+Desk.count()+' 份复盘、'+Notebook.count()+' 篇复盘笔记。清空会一并移除旧版数据，无法撤销。</p><button id="clear" class="outline mt">确认清空本工具记录</button>')
+ $('#clear').onclick=async()=>{try{await Desk.reset();for(const k of ['echo.v2','echo.notes3','echo.tour3','echo.tour31'])localStorage.removeItem(k);location.reload()}catch{toast('存储暂不可用，未能全部清空。')}}
 }
-function verdict(c){
- const g=Echo.gap(c)
- if(g===null)return '无法确认公告与加仓的先后'
- if(typeof g==='string')return '公告标注日期'+(g==='after'?'晚于':'早于')+'加仓日'
- let t=Math.abs(g),h=Math.floor(t/60)
- return '这份公告比加仓'+(g>0?'晚':'早')+'了 '+(h?h+' 小时 ':'')+(t%60?t%60+' 分钟':'')
-}
-function coach(c){
- const head='<div class="row"><span class="star">✦</span><h2>AI 复盘教练</h2></div>'
- if(!stage)return head+'<h1>先看计划，再看发生了什么</h1><p>建仓时，你给后续加仓设定了什么前提？</p><div class="quote">'+esc(c.plan)+'</div><button class="primary full" id="go">回到加仓时刻 →</button>'
- if(stage===1)return head+'<h1>加仓那一刻，你看到了什么？</h1><p>先回忆当时的依据，再揭晓后续信息。</p><div class="hr"></div><small>建仓时的计划　'+c.buy.slice(5)+' 09:50</small><div class="quote">“'+esc(c.plan)+'”</div><h3 class="mb">你当时依据的是哪类信息？</h3>'+['公司正式公告','行业简讯或市场消息','其他材料 / 记不清了'].map((a,i)=>'<label class="pick"><input type="radio" name="answer" value="'+i+'" '+(db.answers[id]===i?'checked':'')+'>'+a+'</label>').join('')+'<button class="primary full mt" id="go">揭晓后续，核对记忆　→</button><div class="sub center mt">可跳过选择，系统不会推断你的动机</div>'
- const {gross,cost,pct}=Echo.money(c),g=Echo.gap(c),late=g==='after'||g>0,choice=db.answers[id]
- const help=g===null?'缺少足够精确的时间，暂时不能判断先后。':late?(choice===0?'你的选择与这份材料的日期不符。':'')+'现有记录无法用这份公告解释加仓。'+(c.id==='C'?'报告日期并非精确上线时刻。':'当时是否还有另一份更早的材料？'):'这份公告的时间符合先后条件。是否实际阅读、是否满足其他条件，仍需核实。'
- return head+'<h1>'+verdict(c)+'</h1><p>'+help+'</p><div class="note mt">加仓　'+c.time.replace('T',' ')+'<br>公告　'+(c.at?.replace('T',' ')||'未知')+'<br>原计划　'+esc(c.plan)+'</div><div class="stats"><div><small>毛盈亏（元）</small><div class="number '+(gross>=0?'up':'down')+'">'+(gross>0?'+':'')+amount(gross)+'</div></div><div><small>简单毛收益率</small><div class="number '+(gross>=0?'up':'down')+'">'+(gross>0?'+':'')+pct+'%</div></div></div><details><summary>查看计算依据</summary><p>卖出 '+amount(c.p[2])+' × 200 − 买入 ('+c.p.slice(0,2).map(amount).join(' + ')+') × 100 = '+amount(gross)+' 元。除以买入总额 '+amount(cost)+' 元得到毛收益率。未计税费、分红。</p></details><div class="hr"></div><h3>下一次复盘，检查哪一条？</h3><p class="mt">把正式公告和加仓的时间顺序，带到其他交易中核对。</p><button class="primary full mt" id="go">生成可编辑的学习规则 →</button><button id="next" class="full link">换一笔复盘</button>'
-}
-async function replay(){
- const t=++ticket
- let c
- try{c=await get(id,stage)}catch{if(t!==ticket)return;main.innerHTML='<div class="card empty mt"><h2>未能读取这笔决策</h2><p>接口超时或数据不可用，未用旧值替代。</p><button class="primary" id="retry">重试</button></div>';$('#retry').onclick=replay;return}
- if(t!==ticket)return
- current=c
- if(stage===2){db.seen[id]=true;save()}
- const x=c.p.at(-1),pct=(x/c.p[0]-1)*100,sim=['A','B','C'].includes(id)
- main.innerHTML='<div class="top wrap between"><div class="wrap"><select aria-label="切换案例" id="stock">'+names().map(([k,v])=>'<option value="'+k+'" '+(k===id?'selected':'')+'>'+esc(v)+'</option>').join('')+'</select>'+badge(id==='C'?'真实报告 · 模拟成交':sim?'模拟案例 '+id:'本人录入')+(stage!==2&&db.seen[id]?badge('已看过结果','warm'):'')+(!sim?'<button class="link" id="editTrade">编辑</button>':'')+'</div><div class="steps">'+['初次建仓','再次加仓','揭晓结果'].map((s,i)=>'<button data-s="'+i+'" class="'+(stage===i?'on':'')+'"><b>0'+(i+1)+'</b>'+s+'</button>').join('')+'</div></div>'+
- '<div class="grid replay"><div class="stack"><section class="card"><div class="row between"><h2>行情回放</h2><div class="tabs"><button data-mode="k" class="'+(mode==='k'?'on':'')+'">K 线</button><button data-mode="line" class="'+(mode==='line'?'on':'')+'">走势</button></div></div><div class="wrap mt"><span class="price">'+amount(x)+'</span><b class="'+(pct>=0?'up':'down')+'">'+(pct>0?'+':'')+pct.toFixed(2)+'%</b><small>相对建仓价</small><small style="margin-left:auto">'+[c.buy+' 10:05',c.time?.replace('T',' '),c.sell+' 14:20'][stage]+'</small></div><div class="chart" id="plot"></div><div class="wrap between"><div class="legend"><span>成交节点</span><span>MA5</span></div><small>模拟走势与量柱，不代表真实行情</small></div></section><section class="card evidence"><div class="wrap between mb"><h2>证据时间线</h2>'+badge(stage===2?'完整记录':'仅显示当时可见信息','blue')+'</div>'+timeline(c)+(stage===2&&c.memory?'<div class="note mt">事后回忆　'+esc(c.memory)+'</div>':'')+(stage?'<div class="sub mt">北京时间 · '+(c.heat==null?'暂无热度':(sim?'模拟':'自填')+'热度 '+c.heat+' / 100')+'</div>':'')+'</section></div><section class="card coach">'+coach(c)+'</section></div>'
- if(sim)chart(c)
- else $('#plot').innerHTML='<div class="note mt">仅有成交记录，未补造行情。下方展示原始成交与笔记。</div>'
- if(!sim){$('.tabs').remove();$('.legend').parentElement.remove();$('.replay h2').textContent='成交回放';$('#editTrade').onclick=()=>entry(db.custom.find(x=>x.id===id))}
- $('#stock').onchange=e=>{id=e.target.value;stage=1;replay()}
- all('[data-s]').forEach(b=>b.onclick=()=>{stage=+b.dataset.s;replay()})
- all('[data-mode]').forEach(b=>b.onclick=()=>{mode=b.dataset.mode;replay()})
- all('[name=answer]').forEach(b=>b.onchange=()=>{db.answers[id]=+b.value;save()})
- $('#go').onclick=()=>{if(stage<2){stage++;nav(0)}else{editing=null;nav(1)}}
- if($('#next'))$('#next').onclick=()=>{id=id==='A'?'B':'A';stage=1;nav(0)}
-}
-const labels={event:'指定公告晚于加仓',price:'相对建仓价跌幅 ≥（%）',heat:'加仓时热度 ≥',date:'加仓日不早于'}
-const describe=r=>Object.keys(labels).filter(k=>r.items[k]).map(k=>k==='event'?labels[k]:k==='price'?'跌幅 ≥ '+r.price+'%':labels[k]+' '+r[k]).join(r.logic==='any'?' 或 ':' 且 ')
-function taskList(){
- return db.tasks.length?db.tasks.map((task,i)=>'<div class="log"><div class="wrap between"><strong>规则 '+(i+1)+'　v'+task.version+'</strong>'+badge(task.paused?'已暂停':task.degraded?'降级中':'运行中',task.paused?'':task.degraded?'warm':'green')+'</div><p>'+esc(describe(task.rule))+'</p><small>每 '+task.rule.every+' 分钟 · 冷却 '+task.rule.cool+' 分钟'+(task.paused?'':' · 下次 '+clock(task.next))+'</small><div class="wrap mt"><button class="link" data-edit="'+i+'">编辑</button><button class="link" data-pause="'+i+'">'+(task.paused?'恢复':'暂停')+'</button><button class="link" data-run="'+i+'">立即核对</button><button class="link" data-hist="'+i+'">版本</button></div></div>').join(''):'<div class="empty"><h3>还没有学习规则</h3><p>从左侧创建，保存后会对全部案例执行一次。</p></div>'
-}
-const clock=ms=>new Date(ms).toLocaleTimeString('zh-CN',{hour12:false})
-const opt=(n,t)=>'<option value="'+n+'">'+t+'</option>'
-function rules(){
- const task=db.tasks[editing],r=task?.rule||{...Echo.parse('如果正式公告晚于加仓，提醒我核对当时的依据。'),every:30,cool:60}
- main.innerHTML='<div class="top"><h1>学习规则</h1><p>把复盘心得变成可重复检查的条件，应用于所有加仓记录。</p></div><div class="grid"><div class="stack"><section class="card"><div class="row between mb"><h2>'+(task?'编辑规则 '+(editing+1):'新建复盘规则')+'</h2>'+badge('本地 AI · 可编辑','blue')+'</div><textarea id="nl" maxlength="300" aria-label="复盘心得">'+esc(r.text)+'</textarea><div class="wrap between mt"><div class="wrap"><button class="light tiny" id="ex1">公告与跌幅</button><button class="light tiny" id="ex2">日期与热度</button></div><button class="primary" id="parse">✦ 解析为条件</button></div><div class="hr"></div><div class="row between"><h3>提醒我复查的条件</h3><select id="logic" style="width:134px"><option value="all">全部满足</option><option value="any">任一满足</option></select></div>'+
- Object.entries(labels).map(([k,label])=>'<div class="cond"><label><input type="checkbox" id="on'+k+'"> '+label+'</label>'+(k==='event'?'':k==='date'?'<input id="date" aria-label="起始日" type="date">':'<input id="'+k+'" aria-label="'+label+'" type="number" min="0" max="100" step=".01">')+'</div>').join('')+
- '<div class="fields mt"><label>执行频率<select id="every">'+[1,5,30,60,1440].map(n=>opt(n,n+' 分钟')).join('')+'</select></label><label>提醒冷却<select id="cool">'+[0,1,10,60,1440].map(n=>opt(n,n+' 分钟')).join('')+'</select></label></div><div class="note mt" id="preview"></div><p class="error mt" id="warning"></p><div class="wrap mt"><button class="primary" id="saveRule">'+(task?'保存新版本':'保存并核对全部决策')+'</button>'+(task?'<button class="outline" id="cancel">取消</button>':'')+'</div></section></div><div class="stack"><section class="card"><div class="wrap between"><h2>我的规则 ('+db.tasks.length+')</h2><button class="link" id="see">运行记录 →</button></div><div id="list">'+taskList()+'</div></section><div class="note">仅在此页面打开期间定时复查历史记录。重新打开会补跑一次到期任务。提醒显示在运行记录中，不连接实盘。<br><br>本地中文分类模型识别意图，程序提取数字。下方结构化条件为执行依据，请核对方向和阈值。</div></div></div>'
- let dirty=false
- function read(){
-   const items={},r={items,text:$('#nl').value,logic:$('#logic').value,every:+$('#every').value,cool:+$('#cool').value}
-   for(const k of Object.keys(labels))if($('#on'+k).checked){
-     items[k]=true
-     if(k!=='event'){const el=$('#'+k);if(!el.value||!el.checkValidity())throw Error('请填写有效的'+labels[k]);r[k]=k==='date'?el.value:+el.value}
-   }
-   if(!Object.keys(items).length)throw Error('请至少选择一个条件。')
-   if(dirty)throw Error('原文已变更，请重新解析并确认。')
-   return r
- }
- function preview(){
-   for(const k of ['price','date','heat'])$('#'+k).disabled=!$('#on'+k).checked
-   try{$('#preview').textContent='每 '+$('#every').value+' 分钟复查所有记录，满足「'+describe(read())+'」时提醒。';$('#warning').textContent='';$('#saveRule').disabled=false}
-   catch(e){$('#warning').textContent=e.message;$('#saveRule').disabled=true;$('#preview').textContent='等待确认条件'}
- }
- function fill(x){
-   for(const k of Object.keys(labels)){$('#on'+k).checked=!!x.items[k];if(k!=='event')$('#'+k).value=x[k]??''}
-   $('#logic').value=x.logic;dirty=false;preview()
- }
- $('#every').value=r.every;$('#cool').value=r.cool;fill(r)
- $('#parse').onclick=()=>{try{fill(Echo.parse($('#nl').value))}catch(e){dirty=true;preview();$('#warning').textContent=e.message}}
- $('#nl').oninput=()=>{dirty=true;preview()}
- for(const [j,text] of [[1,'正式公告晚于加仓且跌幅达到 5%'],[2,'2025-05-01 以来，热度达到 80']])$('#ex'+j).onclick=()=>{$('#nl').value=text;$('#parse').click()}
- all('main input,main select').forEach(e=>e.oninput=preview)
- $('#saveRule').onclick=async()=>{
- const x=read(),i=task?editing:db.tasks.length
- db.tasks[i]={rule:x,version:(task?.version||0)+1,origin:task?.origin||id,history:[...(task?.history||[]),{at:Date.now(),rule:x}],next:Date.now(),sent:[],paused:task?.paused||false}
- save();$('#saveRule').disabled=true;await execute([i]);editing=null;nav(2)}
- if($('#cancel'))$('#cancel').onclick=()=>{editing=null;rules()}
- $('#see').onclick=()=>nav(2);bindList()
-}
-function bindList(){
- all('[data-edit]').forEach(b=>b.onclick=()=>{editing=+b.dataset.edit;nav(1)})
- all('[data-pause]').forEach(b=>b.onclick=()=>{const t=db.tasks[b.dataset.pause];t.paused=!t.paused;t.next=Date.now();save();$('#list').innerHTML=taskList();bindList()})
- all('[data-run]').forEach(b=>b.onclick=async()=>{if(db.tasks[b.dataset.run].paused)return toast('请先恢复任务');await execute([+b.dataset.run]);nav(2)})
- all('[data-hist]').forEach(b=>b.onclick=()=>{const t=db.tasks[b.dataset.hist];popup('版本历史','<p>来源决策 · '+esc(names().find(x=>x[0]===t.origin)?.[1]||'已删除')+'</p>'+t.history.map((x,i)=>'<div class="log"><b>v'+(i+1)+'　'+new Date(x.at).toLocaleString('zh-CN')+'</b><p>'+esc(describe(x.rule))+'</p><small>周期 '+x.rule.every+' 分钟，冷却 '+x.rule.cool+' 分钟</small></div>').join(''))})
-}
-async function execute(indices){
- if(busy)return
- busy=true
- try{
- let data=[],h=health
- if(h==='ok')try{data=await Promise.all(names().map(([k])=>get(k,2)))}catch{h='error'}
- for(const i of indices){
- const task=db.tasks[i];if(!task)continue
- const entries=Echo.run(task,data,Date.now(),h)
- db.logs=[...entries.map(x=>({...x,i})),...db.logs].slice(0,200)
- }
- save()
- }finally{busy=false}
-}
-function logs(){
- main.innerHTML='<div class="wrap top between"><div><h1>运行记录</h1><p>查看每条规则为什么触发，或为什么没有提醒。</p></div><button class="outline" id="back">管理规则 →</button></div><div class="card"><div class="wrap between"><div class="wrap"><strong>数据状态演练</strong><select id="health" style="width:148px">'+[['ok','正常读取'],['stale','模拟缓存过期'],['conflict','模拟来源冲突'],['error','模拟接口失败']].map(([k,v])=>opt(k,v)).join('')+'</select></div><button class="primary" id="runall">立即运行</button></div><p class="sub mt">演练影响本页本次会话的所有任务，切回正常后再次运行可验证恢复。仅保留最近 200 条。</p><div id="feed"></div></div>'
- $('#back').onclick=()=>{editing=null;nav(1)}
- $('#health').value=health;$('#health').onchange=e=>{health=e.target.value}
- $('#runall').onclick=async()=>{if(!db.tasks.some(t=>!t.paused))return toast('请先创建或恢复规则');$('#runall').disabled=true;await execute(db.tasks.map((_,i)=>i));if(tab===2)logs()}
- $('#feed').innerHTML=db.logs.map(x=>'<div class="log"><div class="wrap">'+badge(x.status,x.status==='已提醒'?'blue':x.status==='恢复'?'green':/降级|冷却|待核实/.test(x.status)?'warm':'')+'<strong>'+esc(x.id)+'</strong><small>规则 '+(x.i+1)+' · v'+x.v+'　'+new Date(x.at).toLocaleString('zh-CN')+'</small></div><p>'+esc(x.why)+'</p></div>').join('')||'<div class="empty">还没有执行记录</div>'
-}
-function entry(u){
- const f=(k,label,type='text',val='',attr='required')=>'<label>'+label+'<input name="'+k+'" type="'+type+'" value="'+esc(val)+'" '+attr+'></label>'
- popup(u?'编辑我的决策':'录入一次历史决策','<form id="entry" class="gap"><div class="note">教学简化模式，限不同日期建仓、加仓各 100 股，随后清仓 200 股。建仓和卖出时刻为演示假设。请使用别名，不填账号。</div>'+f('name','标的别名','text',u?.name,'required maxlength="20"')+'<div class="fields">'+['建仓日','加仓时间','清仓日'].map((label,i)=>f('d'+i,label,i===1?'datetime-local':'date',[u?.buy,u?.time,u?.sell][i])+f('p'+i,'成交价（元）','number',u?.p[i],'required min="0.01" max="999999" step="0.01"')).join('')+f('at','公告发布时间（可空）','datetime-local',u?.at,'')+f('heat','热度 0–100（可空）','number',u?.heat,'min="0" max="100"')+'</div>'+f('report','公告标题或来源（可空）','text',u?.report,'maxlength="100"')+f('plan','原计划（可填不详）','text',u?.plan,'required maxlength="180"')+f('memory','事后回忆（可空）','text',u?.memory,'maxlength="180"')+'<div id="err" class="error"></div><button class="primary">保存并复盘</button></form>')
- $('#entry').onsubmit=e=>{
- e.preventDefault();const x=Object.fromEntries(new FormData(e.target)),day=x.d1.slice(0,10)
- if(!(x.d0<day&&day<x.d2)||!x.name.trim()||!x.plan.trim()||x.d2>new Date(Date.now()+28800000).toISOString().slice(0,10)){return $('#err').textContent='请检查名称、计划和日期，建仓日须早于加仓日，加仓日须早于清仓日，不能晚于今天。'}
- id=u?.id||'U'+Date.now()
- db.custom=db.custom.filter(c=>c.id!==id)
- db.custom.push({id,name:x.name,buy:x.d0,time:x.d1,day,sell:x.d2,p:[+x.p0,+x.p1,+x.p2],heat:x.heat===''?null:+x.heat,at:x.at,report:x.report||'用户自述时间，缺少原文',plan:x.plan,memory:x.memory,rev:(u?.rev||0)+1})
- delete db.answers[id];save();dlg.close();stage=1;nav(0)}
-}
-$('#add').onclick=()=>entry()
-$('#about').onclick=()=>popup('关于回响 Echo','<div class="gap"><p>先切换标的，再选择建仓、加仓或揭晓。A、B 为完整虚构案例。贵州茅台案例仅财报为真实公开材料，成交、原计划和模拟路径均为假设。</p><p>图表按成交价锚定模拟序列，横轴为相对顺序。MA5 是最近五个模拟收盘价均值。日期精度的报告展示标注日，不推断盘中首发时间。</p><p>学习规则由浏览器端朴素贝叶斯意图识别和条件提取生成，复盘解释由时间和金额规则组织。没有调用外部大模型。请手动检查模型误解的方向或数字。</p><p>仅适用于历史复盘，无交易或荐股功能。刷新页面不影响本机记录。运行规则会读取完整历史结果。</p></div>')
-$('#data').onclick=()=>{popup('管理本地数据','<p>本机有 '+db.custom.length+' 笔手录决策、'+db.tasks.length+' 条规则。清空会移除本工具的全部本地记录，无法恢复。</p><button class="outline mt" id="clear">确认清空本工具记录</button>');$('#clear').onclick=()=>{localStorage.removeItem(key);location.reload()}}
-async function tick(){
- const due=db.tasks.map((t,i)=>!t.paused&&t.next<=Date.now()?i:-1).filter(i=>i>=0)
- if(!due.length||busy)return
- await execute(due);if(tab===2)logs();if(tab===1){$('#list').innerHTML=taskList();bindList()}toast('定时复查完成，请查看运行记录')
-}
-nav(0);setInterval(tick,5000);tick()
+Desk.init().then(()=>{
+ Notebook.init()
+ nav(3)
+ try{if(!localStorage.getItem('echo.tour31'))tutorial()}catch{}
+})
 </script></body></html>
